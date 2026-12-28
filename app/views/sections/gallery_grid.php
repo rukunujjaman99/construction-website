@@ -1,0 +1,1 @@
+<?= sec_open($d) . sec_head($d) ?><div class="row g-3"><?php foreach ($d['items'] ?? [] as $p): ?><div class="col-6 col-md-3 reveal"><?= photo_card($p, true) ?></div><?php endforeach ?></div></div></section>

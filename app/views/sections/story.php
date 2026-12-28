@@ -1,0 +1,4 @@
+<?= sec_open($d) ?><div class="row g-4 g-lg-5 align-items-center"><div class="col-lg-6 reveal"><div class="kicker line"><?= e($d['kicker'] ?? '') ?></div><h2><?= hl($d['title'] ?? '') ?></h2><?php foreach (lines($d['text'] ?? '') as $p): ?><p class="muted"><?= e(tokens($p)) ?></p><?php endforeach ?>
+<div class="row g-3"><?php foreach ($d['badges'] ?? [] as $b): ?><div class="col-sm-6"><div class="why"><?= bi($b['icon']) ?><div><b><?= e($b['title']) ?></b><span><?= e($b['text']) ?></span></div></div></div><?php endforeach ?></div></div>
+<div class="col-6 col-lg-3 reveal"><?= img_tag($d['image1'] ?? '', $d['title'] ?? '', 'photo') ?><?php if (!empty($d['card_value'])): ?><div class="cardx text-center mt-3 h-auto"><b class="fs-3 text-gold"><?= e($d['card_value']) ?></b><br><?= e($d['card_label'] ?? '') ?></div><?php endif ?></div>
+<div class="col-6 col-lg-3 reveal"><?= img_tag($d['image2'] ?? '', $d['title'] ?? '', 'photo') ?></div></div></div></section>

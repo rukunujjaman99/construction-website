@@ -1,0 +1,1 @@
+<section class="sec-a pb-0"><div class="container"><iframe title="Map" class="w-100 rounded-4 border-0" height="420" loading="lazy" src="https://www.google.com/maps?q=<?= e(rawurlencode(setting('map_query') ?: setting('address'))) ?>&amp;output=embed"></iframe></div></section>

@@ -1,0 +1,3 @@
+<?php use App\Core\Auth; ?>
+<ul class="nav nav-pills mb-3 flex-wrap"><?php foreach (['index' => 'Meta editor', 'general' => 'Global SEO', 'code' => 'Header / Body / Footer code'] as $k => $t): if ($k === 'code' && !Auth::can('code')) continue; ?><li class="nav-item"><a class="nav-link<?= $tab === $k ? ' active' : '' ?>" href="<?= e(url($k === 'index' ? 'admin/seo' : "admin/seo/$k")) ?>"><?= $t ?></a></li><?php endforeach ?>
+<li class="nav-item"><a class="nav-link" href="<?= e(url('admin/redirects')) ?>">Redirects</a></li><li class="nav-item"><a class="nav-link" href="<?= e(url('sitemap.xml')) ?>" target="_blank">sitemap.xml</a></li><li class="nav-item"><a class="nav-link" href="<?= e(url('robots.txt')) ?>" target="_blank">robots.txt</a></li></ul>

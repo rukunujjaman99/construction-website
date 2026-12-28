@@ -1,0 +1,2720 @@
+{
+ "roles": [
+  [
+   "Super Admin",
+   [],
+   1
+  ],
+  [
+   "Admin",
+   [
+    "pages",
+    "services",
+    "posts",
+    "posts_all",
+    "menus",
+    "media",
+    "enquiries",
+    "settings",
+    "seo",
+    "users"
+   ],
+   0
+  ],
+  [
+   "Editor",
+   [
+    "pages",
+    "services",
+    "posts",
+    "posts_all",
+    "menus",
+    "media",
+    "enquiries"
+   ],
+   0
+  ],
+  [
+   "Author",
+   [
+    "posts"
+   ],
+   0
+  ],
+  [
+   "SEO Manager",
+   [
+    "seo"
+   ],
+   0
+  ]
+ ],
+ "settings": {
+  "site_name": "Monoform Construction Pte. Ltd.",
+  "site_short": "Monoform Construction",
+  "uen": "202555896R",
+  "logo": "assets/img/logo.png",
+  "logo_full": "assets/img/logo-full.png",
+  "favicon": "assets/img/favicon.png",
+  "color_primary": "#f57c0f",
+  "color_light": "#ff9a3c",
+  "footer_about": "Monoform Construction Pte. Ltd. provides construction, renovation and maintenance services for homes and businesses across Singapore.",
+  "footer_links_title": "Quick Links",
+  "copyright": "© {year} {site} (UEN {uen}). All rights reserved.",
+  "maintenance": "0",
+  "phone": "+65 9097 6921",
+  "whatsapp": "6590976921",
+  "email": "monofcsg@gmail.com",
+  "address": "5 ROWELL ROAD, #02-02, SINGAPORE 207963",
+  "map_query": "5 Rowell Road Singapore 207963",
+  "hours": "Monday – Friday|7:00 AM – 10:00 PM\nSaturday – Sunday|7:00 AM – 10:00 PM\nEmergency Service|24/7 Available",
+  "open_hour": "7",
+  "close_hour": "22",
+  "header_note": "24/7 Emergency",
+  "header_button": "Call Us",
+  "card_badge": "24/7 SERVICE",
+  "notify_email": "monofcsg@gmail.com",
+  "facebook": "#",
+  "youtube": "#",
+  "linkedin": "#",
+  "instagram": "#",
+  "form_kicker": "Free consultation",
+  "form_title": "Get Your Free Consultation",
+  "form_text": "Ready to transform your space? Contact us today for a free consultation and transparent quote.",
+  "form_button": "Send Enquiry",
+  "coverage_title": "Island-wide Service Across Singapore",
+  "coverage_text": "Choose your area to ask for a quote.",
+  "coverage_areas": "Ang Mo Kio\nBedok\nBishan\nBukit Batok\nBukit Merah\nBukit Timah\nClementi\nGeylang\nHougang\nJurong East\nJurong West\nKallang\nMarine Parade\nNovena\nOrchard\nPasir Ris\nPunggol\nQueenstown\nSengkang\nSerangoon\nTampines\nToa Payoh\nWoodlands\nYishun\nCBD",
+  "post_help": "Send us photos and your location. We confirm the scope and give a written quotation before work starts.",
+  "svc_items_title": "Explore *{service}*",
+  "svc_pricing_title": "Pricing & *Quote Builder*",
+  "svc_why_title": "Why Work With *Us*",
+  "svc_why": "shield-check|Registered Company|UEN {uen}, based in Singapore.\ncash-coin|Clear Pricing|Written quotation before work starts.\nstopwatch|Fast Response|24/7 line for urgent problems.\naward|Quality Handover|We check the work with you.",
+  "svc_process_title": "How It *Works*",
+  "svc_steps": "telephone-fill|Tell us|Send the job details and photos.\nfile-earmark-text|Get a quote|We confirm scope and price in writing.\ncalendar-check|We visit|Our team arrives at the agreed time.\ncheck-lg|Handover|We check the work and clean up.",
+  "svc_gallery_title": "Service *Photos*",
+  "svc_faq_title": "Frequently Asked *Questions*",
+  "svc_other_title": "Other *Services*",
+  "post_related_title": "Related *Articles*",
+  "seo_description": "Looking for a contractor in Singapore? Monoform Construction provides Swimming Pool, Electrical, Complete Renovation, Painting, Waterproofing, Epoxy Floor,",
+  "seo_separator": "|",
+  "og_image": "assets/img/logo-full.png",
+  "seo_index": "1",
+  "google_verification": "",
+  "ga_id": "",
+  "robots_extra": ""
+ },
+ "categories": [
+  [
+   "service",
+   "home",
+   "Home"
+  ],
+  [
+   "service",
+   "pool",
+   "Pool"
+  ],
+  [
+   "service",
+   "water",
+   "Water & Leaks"
+  ],
+  [
+   "service",
+   "electric",
+   "Electrical"
+  ],
+  [
+   "service",
+   "floor",
+   "Flooring"
+  ],
+  [
+   "post",
+   "pool",
+   "Pool"
+  ],
+  [
+   "post",
+   "electrical",
+   "Electrical"
+  ],
+  [
+   "post",
+   "waterproofing",
+   "Waterproofing"
+  ],
+  [
+   "post",
+   "home",
+   "Home services"
+  ]
+ ],
+ "services": [
+  {
+   "title": "Complete Renovation",
+   "slug": "renovation",
+   "icon": "house-gear",
+   "category": "home",
+   "card_title": "Complete Renovation",
+   "image": "assets/img/svc-renovation.jpg",
+   "card_points": "Full Home Renovation\nPlastering\nHacking\nPartition & Ceiling\nKitchen Renovation",
+   "more_points": "Bathroom Renovation\nHDB & Condo Renovation",
+   "menu_heading": "Renovation Services",
+   "menu_links": "Complete Renovation Overview|full\nFull Home Renovation|full\nKitchen Renovation Singapore|kitchen\nBathroom Renovation Singapore|bathroom\nBedroom & Living Room Renovation|bedroom\nHDB & Condominium Renovation|hdb\nPlastering|full\nHacking|full\nPartition & Ceiling|bedroom",
+   "hero_image": "assets/img/renov-bath.jpg",
+   "tagline": "Complete home renovation, from planning to finishing touches.",
+   "overview": "Get a fresh, modern home without coordinating many trades. We handle planning, carpentry, electrical, plumbing and finishing for HDB, condo and landed homes.",
+   "highlights": "One team for all trades\nProject manager on every job\nHDB and MCST coordination\nWritten scope before work",
+   "items": [
+    {
+     "title": "Full Home Renovation",
+     "anchor": "full",
+     "image": "assets/img/renov-kitchen.jpg",
+     "text": "A complete makeover of your home, from demolition through to final handover.",
+     "problems": "Confusing layouts\nWorn-out fixtures\nToo many contractors",
+     "included": "Space planning\nDemolition and rebuild\nFlooring and ceilings\nElectrical and plumbing"
+    },
+    {
+     "title": "Kitchen Renovation",
+     "anchor": "kitchen",
+     "image": "assets/img/renov-kitchen2.jpg",
+     "text": "Turn a cramped or dated kitchen into a practical, stylish heart of your home.",
+     "problems": "Cluttered counters\nAwkward workflow\nOld cabinets",
+     "included": "Custom cabinets\nStone countertops\nBacksplash tiling\nUnder-cabinet lighting"
+    },
+    {
+     "title": "Bathroom Renovation",
+     "anchor": "bathroom",
+     "image": "assets/img/renov-bath.jpg",
+     "text": "A relaxing, durable bathroom that copes well with Singapore's humid climate.",
+     "problems": "Dampness and leaks\nCramped layout\nFailing fixtures",
+     "included": "Waterproofing\nWall and floor tiles\nShower and bathtub\nVanity and mirror"
+    },
+    {
+     "title": "Bedroom & Living Room",
+     "anchor": "bedroom",
+     "image": "assets/img/renov-team.jpg",
+     "text": "Comfortable living spaces with smarter storage, lighting and feature details.",
+     "problems": "Limited storage\nDated lighting\nTired walls",
+     "included": "Built-in wardrobes\nFeature walls\nFalse ceiling\nTV console"
+    },
+    {
+     "title": "HDB & Condominium",
+     "anchor": "hdb",
+     "image": "assets/img/story-site.jpg",
+     "text": "Renovation with permits, building rules and limited space taken care of.",
+     "problems": "Permit paperwork\nWork-hour limits\nSmall floor area",
+     "included": "HDB permit filing\nMCST coordination\nLift protection\nSpace planning"
+    }
+   ],
+   "prices": [
+    {
+     "label": "3-Room HDB Full Renovation",
+     "price": "On quotation"
+    },
+    {
+     "label": "4-Room HDB Full Renovation",
+     "price": "On quotation"
+    },
+    {
+     "label": "5-Room HDB / EC Full Renovation",
+     "price": "On quotation"
+    },
+    {
+     "label": "Condominium",
+     "price": "On quotation"
+    },
+    {
+     "label": "Landed Property",
+     "price": "On quotation"
+    }
+   ],
+   "price_note": "We confirm the price in writing after assessing your home.",
+   "quote_options": "Kitchen Renovation\nBathroom Renovation\nMaster Bedroom with Wardrobe\nLiving/Dining Area\nBalcony/Service Yard\nStudy Room",
+   "faqs": [
+    {
+     "q": "How long does a full renovation take?",
+     "a": "Typically 8–12 weeks. Smaller HDB flats may take 6–8 weeks; larger homes 12–20 weeks."
+    },
+    {
+     "q": "Do I need to move out?",
+     "a": "It depends on the scope. We discuss this at the site visit."
+    },
+    {
+     "q": "Do you handle permits?",
+     "a": "Yes, including HDB permit applications and MCST coordination."
+    },
+    {
+     "q": "How do I get a quotation?",
+     "a": "Use the quote builder or WhatsApp us with photos and your location."
+    },
+    {
+     "q": "Which areas do you cover?",
+     "a": "Island-wide in Singapore."
+    },
+    {
+     "q": "Do you handle urgent jobs?",
+     "a": "Yes, call our 24/7 emergency line."
+    }
+   ],
+   "sort": 1,
+   "status": "published"
+  },
+  {
+   "title": "Swimming Pool Services",
+   "slug": "pool",
+   "icon": "water",
+   "category": "pool",
+   "card_title": "Complete Swimming Pool Services",
+   "image": "assets/img/svc-pool.jpg",
+   "card_points": "Pool Repair\nPool Contractor\nEmergency Pool Services\nPool Maintenance\nFilter Repair",
+   "more_points": "Pump Repair\nPool Construction",
+   "menu_heading": "Pool Services",
+   "menu_links": "Pool Contractor|maintenance\nEmergency Pool Services|leak\nPool Repair|leak\nPool Maintenance|maintenance\nFilter Repair|pump\nPump Repair|pump\nPool Construction|build\nJacuzzi Installation|build\nWater Feature Installation|build\nPond Filtration System|build",
+   "hero_image": "assets/img/svc-pool.jpg",
+   "tagline": "Pool maintenance, repair and construction.",
+   "overview": "Keep your pool clear, safe and running. We look after cleaning, leaks, pumps, filters and new installations for private homes and condominiums.",
+   "highlights": "Leak and equipment checks\nHomes and condominiums\n24/7 emergency support\nWritten quotation first",
+   "items": [
+    {
+     "title": "Pool Maintenance",
+     "anchor": "maintenance",
+     "image": "assets/img/blog-leak.jpg",
+     "text": "Regular care that keeps water clear and equipment working as it should.",
+     "problems": "Cloudy water\nAlgae growth\nIrregular cleaning",
+     "included": "Water testing\nVacuum and brushing\nFilter cleaning\nEquipment check"
+    },
+    {
+     "title": "Leak Detection & Repair",
+     "anchor": "leak",
+     "image": "assets/img/blog-detect.jpg",
+     "text": "Find where water is escaping before repairing, so you fix the right problem.",
+     "problems": "Dropping water level\nWet ground\nHigh water bills",
+     "included": "Visual inspection\nPressure testing\nDye testing\nTargeted repair"
+    },
+    {
+     "title": "Pump & Filter Repair",
+     "anchor": "pump",
+     "image": "assets/img/blog-pump.jpg",
+     "text": "Restore circulation by repairing or replacing faulty pumps and filters.",
+     "problems": "Noisy pump\nWeak water flow\nLeaking seals",
+     "included": "Fault diagnosis\nSeal replacement\nFilter servicing\nPump replacement"
+    },
+    {
+     "title": "Tiles & Waterproofing",
+     "anchor": "tile",
+     "image": "assets/img/blog-tile.jpg",
+     "text": "Repair damaged tiles and failed waterproofing to protect the pool shell.",
+     "problems": "Loose tiles\nFailed grout\nHidden seepage",
+     "included": "Tile replacement\nRegrouting\nWaterproof membrane\nSurface finishing"
+    },
+    {
+     "title": "Construction & Features",
+     "anchor": "build",
+     "image": "assets/img/blog-pool.jpg",
+     "text": "New pools, jacuzzis, water features and ponds planned around your space.",
+     "problems": "Unused outdoor space\nOld pool design\nPoor circulation",
+     "included": "Design consultation\nPool construction\nJacuzzi installation\nPond filtration"
+    }
+   ],
+   "prices": [
+    {
+     "label": "Pool Maintenance",
+     "price": "On quotation"
+    },
+    {
+     "label": "Leak Detection & Repair",
+     "price": "On quotation"
+    },
+    {
+     "label": "Pump & Filter Repair",
+     "price": "On quotation"
+    },
+    {
+     "label": "Tiles & Waterproofing",
+     "price": "On quotation"
+    },
+    {
+     "label": "Construction & Features",
+     "price": "On quotation"
+    }
+   ],
+   "price_note": "The price depends on the size, condition and materials. We confirm it in writing. See the pool leak cost guide.",
+   "quote_options": "Pool Maintenance\nLeak Detection & Repair\nPump & Filter Repair\nTiles & Waterproofing\nConstruction & Features",
+   "faqs": [
+    {
+     "q": "How often should a pool be serviced?",
+     "a": "It depends on use and surroundings. Weekly is common for active pools."
+    },
+    {
+     "q": "Can leaks be fixed without draining?",
+     "a": "Some can. Tile and structural repairs usually need partial or full draining."
+    },
+    {
+     "q": "What does leak repair cost?",
+     "a": "See our pool leak guide, then ask for a site assessment."
+    },
+    {
+     "q": "How do I get a quotation?",
+     "a": "Use the quote builder or WhatsApp us with photos and your location."
+    },
+    {
+     "q": "Which areas do you cover?",
+     "a": "Island-wide in Singapore."
+    },
+    {
+     "q": "Do you handle urgent jobs?",
+     "a": "Yes, call our 24/7 emergency line."
+    }
+   ],
+   "sort": 2,
+   "status": "published"
+  },
+  {
+   "title": "Painting Services",
+   "slug": "painting",
+   "icon": "paint-bucket",
+   "category": "home",
+   "card_title": "Premium Painting Services",
+   "image": "assets/img/svc-painting.jpg",
+   "card_points": "Best House Painting Services\nHDB Painting\nOffice Painting\nLanded Property Painting\nCommercial Painting",
+   "more_points": "",
+   "menu_heading": "Painting Services",
+   "menu_links": "Best House Painting|interior\nPainting Contractor|interior\nOffice Painting|office\nLanded Property Painting|landed\nCommercial Painting|office\nHDB Painting|hdb",
+   "hero_image": "assets/img/blog-paint.jpg",
+   "tagline": "Interior and exterior painting for homes and businesses.",
+   "overview": "A clean, lasting finish starts with preparation. We repair surfaces, protect your belongings and paint HDB, condo, landed and commercial spaces.",
+   "highlights": "Surface preparation included\nFurniture protection\nHomes and offices\nTidy handover",
+   "items": [
+    {
+     "title": "Interior Painting",
+     "anchor": "interior",
+     "image": "assets/img/blog-paint.jpg",
+     "text": "Fresh walls and ceilings with careful preparation and neat edges.",
+     "problems": "Stained walls\nPeeling paint\nDull rooms",
+     "included": "Surface sanding\nCrack filling\nPrimer coat\nFinishing coats"
+    },
+    {
+     "title": "Exterior Painting",
+     "anchor": "exterior",
+     "image": "assets/img/svc-painting.jpg",
+     "text": "Weather-ready coatings that protect outside walls from sun and rain.",
+     "problems": "Faded facade\nHairline cracks\nAlgae stains",
+     "included": "Pressure washing\nCrack repair\nSealer coat\nWeather-resistant paint"
+    },
+    {
+     "title": "HDB Painting",
+     "anchor": "hdb",
+     "image": "assets/img/renov-kitchen.jpg",
+     "text": "Planned painting for flats, with minimal disruption to daily life.",
+     "problems": "Tight schedules\nFurniture in place\nOld paint marks",
+     "included": "Colour advice\nFurniture covering\nWall preparation\nClean-up"
+    },
+    {
+     "title": "Office & Commercial",
+     "anchor": "office",
+     "image": "assets/img/renov-team.jpg",
+     "text": "Painting scheduled around your business hours to limit downtime.",
+     "problems": "Working-hour limits\nWorn walls\nBrand colours",
+     "included": "After-hours option\nArea protection\nFeature walls\nDoor and frame paint"
+    },
+    {
+     "title": "Landed Property",
+     "anchor": "landed",
+     "image": "assets/img/story-site.jpg",
+     "text": "Larger homes painted inside and out under one coordinated plan.",
+     "problems": "High walls\nOutdoor wear\nMany surfaces",
+     "included": "Site assessment\nSafe access\nGate and railing paint\nFull repaint"
+    }
+   ],
+   "prices": [
+    {
+     "label": "Interior Painting",
+     "price": "On quotation"
+    },
+    {
+     "label": "Exterior Painting",
+     "price": "On quotation"
+    },
+    {
+     "label": "HDB Painting",
+     "price": "On quotation"
+    },
+    {
+     "label": "Office & Commercial",
+     "price": "On quotation"
+    },
+    {
+     "label": "Landed Property",
+     "price": "On quotation"
+    }
+   ],
+   "price_note": "The price depends on the size, condition and materials. We confirm it in writing.",
+   "quote_options": "Interior Painting\nExterior Painting\nHDB Painting\nOffice & Commercial\nLanded Property",
+   "faqs": [
+    {
+     "q": "How long does painting take?",
+     "a": "It depends on size and surface condition. We give a timeline with the quotation."
+    },
+    {
+     "q": "Do you move furniture?",
+     "a": "Tell us what needs moving when you request the quote."
+    },
+    {
+     "q": "Can you paint over damp walls?",
+     "a": "Damp should be fixed first, or the finish will fail."
+    },
+    {
+     "q": "How do I get a quotation?",
+     "a": "Use the quote builder or WhatsApp us with photos and your location."
+    },
+    {
+     "q": "Which areas do you cover?",
+     "a": "Island-wide in Singapore."
+    },
+    {
+     "q": "Do you handle urgent jobs?",
+     "a": "Yes, call our 24/7 emergency line."
+    }
+   ],
+   "sort": 3,
+   "status": "published"
+  },
+  {
+   "title": "Waterproofing Services",
+   "slug": "waterproofing",
+   "icon": "droplet-half",
+   "category": "water",
+   "card_title": "Professional Waterproofing Services",
+   "image": "assets/img/svc-waterproof.jpg",
+   "card_points": "Roof Repair\nExternal Wall Waterproofing\nBasement Waterproofing\nBathroom Waterproofing\nRoof Waterproofing",
+   "more_points": "Balcony Waterproofing\nRope Access",
+   "menu_heading": "Waterproofing",
+   "menu_links": "Roof Waterproofing|roof\nBathroom Waterproofing|bathroom\nBasement Waterproofing|basement\nBalcony Waterproofing|balcony\nExternal Wall Waterproofing|balcony\nRope Access|balcony\nLeakage & Seepage Repair|tiled",
+   "hero_image": "assets/img/blog-rooftop.jpg",
+   "tagline": "Stop leaks and seepage at the source.",
+   "overview": "Water can travel far from where it gets in. We trace the path first, then seal roofs, bathrooms, basements, balconies and external walls.",
+   "highlights": "Source traced first\nRoof to basement\nRope access available\nWritten quotation",
+   "items": [
+    {
+     "title": "Roof Waterproofing",
+     "anchor": "roof",
+     "image": "assets/img/blog-rooftop.jpg",
+     "text": "Protect flat and pitched roofs against heavy rain and strong sun.",
+     "problems": "Ceiling stains\nPonding water\nCracked membrane",
+     "included": "Roof inspection\nSurface preparation\nMembrane coating\nDrainage check"
+    },
+    {
+     "title": "Bathroom Waterproofing",
+     "anchor": "bathroom",
+     "image": "assets/img/renov-bath.jpg",
+     "text": "Stop seepage into walls and the unit below your bathroom.",
+     "problems": "Damp walls\nCeiling leak below\nMouldy grout",
+     "included": "Leak testing\nMembrane treatment\nRegrouting\nSeal fittings"
+    },
+    {
+     "title": "Basement Waterproofing",
+     "anchor": "basement",
+     "image": "assets/img/blog-basement.jpg",
+     "text": "Deal with seepage through basement walls, joints and floors.",
+     "problems": "Damp patches\nWhite deposits\nMusty smell",
+     "included": "Seepage mapping\nCrack injection\nProtective coating\nDrainage advice"
+    },
+    {
+     "title": "Balcony & Wall",
+     "anchor": "balcony",
+     "image": "assets/img/blog-flat.jpg",
+     "text": "Seal balconies and external walls before water reaches inside.",
+     "problems": "Water entry\nPeeling paint\nHairline cracks",
+     "included": "Wall inspection\nJoint sealing\nWaterproof coating\nRope access"
+    },
+    {
+     "title": "Leakage & Seepage Repair",
+     "anchor": "tiled",
+     "image": "assets/img/blog-roof.jpg",
+     "text": "Targeted repair for active leaks and recurring water marks.",
+     "problems": "Recurring stains\nUnknown source\nDripping ceiling",
+     "included": "Source tracing\nLocal repair\nFollow-up check\nSurface making good"
+    }
+   ],
+   "prices": [
+    {
+     "label": "Roof Waterproofing",
+     "price": "On quotation"
+    },
+    {
+     "label": "Bathroom Waterproofing",
+     "price": "On quotation"
+    },
+    {
+     "label": "Basement Waterproofing",
+     "price": "On quotation"
+    },
+    {
+     "label": "Balcony & Wall",
+     "price": "On quotation"
+    },
+    {
+     "label": "Leakage & Seepage Repair",
+     "price": "On quotation"
+    }
+   ],
+   "price_note": "The price depends on the size, condition and materials. We confirm it in writing.",
+   "quote_options": "Roof Waterproofing\nBathroom Waterproofing\nBasement Waterproofing\nBalcony & Wall\nLeakage & Seepage Repair",
+   "faqs": [
+    {
+     "q": "Can you fix a leak without hacking?",
+     "a": "Sometimes. We confirm the method after inspection."
+    },
+    {
+     "q": "Do you give a warranty?",
+     "a": "Warranty terms are written in your quotation."
+    },
+    {
+     "q": "Should I wait for dry weather?",
+     "a": "Some coatings need dry conditions. We plan the timing with you."
+    },
+    {
+     "q": "How do I get a quotation?",
+     "a": "Use the quote builder or WhatsApp us with photos and your location."
+    },
+    {
+     "q": "Which areas do you cover?",
+     "a": "Island-wide in Singapore."
+    },
+    {
+     "q": "Do you handle urgent jobs?",
+     "a": "Yes, call our 24/7 emergency line."
+    }
+   ],
+   "sort": 4,
+   "status": "published"
+  },
+  {
+   "title": "Electrical Services",
+   "slug": "electrical",
+   "icon": "lightning-charge",
+   "category": "electric",
+   "card_title": "Professional Electrical Services",
+   "image": "assets/img/svc-electrical.jpg",
+   "card_points": "Electrical Wiring\nElectrical Troubleshooting\nLighting Services\nHouse Rewiring\nDB Box Services",
+   "more_points": "",
+   "menu_heading": "Electrical Services",
+   "menu_links": "Electrical Wiring|wiring\nHouse Rewiring|wiring\nDB Box Services|db\nSocket & Switch|socket\n3-Phase Power|inspection\nEarthing & Grounding|inspection\nElectrical Inspection|inspection",
+   "hero_image": "assets/img/blog-elec.jpg",
+   "tagline": "Wiring, power faults and electrical upgrades.",
+   "overview": "Electrical faults are a safety matter. We help with wiring, DB boxes, sockets, lighting and power trips for homes and commercial units.",
+   "highlights": "Safety checks\nHomes and offices\nUrgent fault call-outs\nClear written scope",
+   "items": [
+    {
+     "title": "Wiring & Rewiring",
+     "anchor": "wiring",
+     "image": "assets/img/blog-elec.jpg",
+     "text": "New or replacement wiring for renovations and older properties.",
+     "problems": "Old wiring\nToo few points\nExposed cables",
+     "included": "Wiring survey\nConcealed wiring\nNew circuits\nTesting"
+    },
+    {
+     "title": "DB Box & Power Trips",
+     "anchor": "db",
+     "image": "assets/img/blog-power.jpg",
+     "text": "Find why the power trips and put the fault right.",
+     "problems": "Repeated trips\nBurning smell\nOverloaded circuits",
+     "included": "Fault tracing\nBreaker replacement\nDB box upgrade\nLoad check"
+    },
+    {
+     "title": "Sockets & Switches",
+     "anchor": "socket",
+     "image": "assets/img/blog-socket.jpg",
+     "text": "Add, move or replace power points where you actually need them.",
+     "problems": "Loose sockets\nExtension clutter\nFaulty switches",
+     "included": "New sockets\nRelocation\nSwitch replacement\nHigh-load points"
+    },
+    {
+     "title": "Lighting Services",
+     "anchor": "lighting",
+     "image": "assets/img/blog-light.jpg",
+     "text": "Install and repair lighting for comfort and better visibility.",
+     "problems": "Dim rooms\nFlickering lights\nOld fittings",
+     "included": "Ceiling lights\nDownlights\nFan installation\nDimmer setup"
+    },
+    {
+     "title": "Inspection & Earthing",
+     "anchor": "inspection",
+     "image": "assets/img/work-electrical.jpg",
+     "text": "Check the condition of your electrical system and its earthing.",
+     "problems": "Mild shocks\nOld property\nUnknown faults",
+     "included": "Visual inspection\nEarthing check\nThree-phase checks\nFindings report"
+    }
+   ],
+   "prices": [
+    {
+     "label": "Wiring & Rewiring",
+     "price": "On quotation"
+    },
+    {
+     "label": "DB Box & Power Trips",
+     "price": "On quotation"
+    },
+    {
+     "label": "Sockets & Switches",
+     "price": "On quotation"
+    },
+    {
+     "label": "Lighting Services",
+     "price": "On quotation"
+    },
+    {
+     "label": "Inspection & Earthing",
+     "price": "On quotation"
+    }
+   ],
+   "price_note": "The price depends on the size, condition and materials. We confirm it in writing.",
+   "quote_options": "Wiring & Rewiring\nDB Box & Power Trips\nSockets & Switches\nLighting Services\nInspection & Earthing",
+   "faqs": [
+    {
+     "q": "What if I smell burning?",
+     "a": "Switch off the power if it is safe and call us at once."
+    },
+    {
+     "q": "Who certifies the work?",
+     "a": "Ask us who will carry out and certify your job."
+    },
+    {
+     "q": "Can you add more sockets?",
+     "a": "Usually, after checking the circuit load."
+    },
+    {
+     "q": "How do I get a quotation?",
+     "a": "Use the quote builder or WhatsApp us with photos and your location."
+    },
+    {
+     "q": "Which areas do you cover?",
+     "a": "Island-wide in Singapore."
+    },
+    {
+     "q": "Do you handle urgent jobs?",
+     "a": "Yes, call our 24/7 emergency line."
+    }
+   ],
+   "sort": 5,
+   "status": "published"
+  },
+  {
+   "title": "Epoxy Floor Services",
+   "slug": "epoxy",
+   "icon": "layers",
+   "category": "floor",
+   "card_title": "Professional Epoxy Floor Services",
+   "image": "assets/img/blog-epoxy.jpg",
+   "card_points": "Residential Epoxy Flooring\nCommercial Epoxy Flooring\nIndustrial & Warehouse Flooring\nGarage Epoxy Coating\nEpoxy Floor Repair & Refinishing",
+   "more_points": "",
+   "menu_heading": "Epoxy Flooring",
+   "menu_links": "Residential Epoxy|home\nCommercial & Industrial|commercial\nWarehouse Flooring|warehouse\nGarage Epoxy Coating|garage\nEpoxy Repair & Refinishing|repair",
+   "hero_image": "assets/img/blog-epoxy.jpg",
+   "tagline": "Durable, easy-clean floor coatings.",
+   "overview": "A good epoxy floor depends on preparation. We grind, repair and coat floors in homes, garages, warehouses and commercial spaces.",
+   "highlights": "Surface grinding\nMoisture check\nHomes to warehouses\nCuring time explained",
+   "items": [
+    {
+     "title": "Residential Epoxy",
+     "anchor": "home",
+     "image": "assets/img/blog-epoxy.jpg",
+     "text": "A smooth, seamless finish that is simple to keep clean at home.",
+     "problems": "Stained floors\nDusty concrete\nGrout lines",
+     "included": "Floor grinding\nPrimer coat\nEpoxy coat\nTop coat"
+    },
+    {
+     "title": "Commercial & Industrial",
+     "anchor": "commercial",
+     "image": "assets/img/blog-basement.jpg",
+     "text": "Hard-wearing floors for busy shops, kitchens and workshops.",
+     "problems": "Heavy traffic\nChemical spills\nSlippery areas",
+     "included": "Site assessment\nSurface repair\nAnti-slip option\nLine marking"
+    },
+    {
+     "title": "Warehouse Flooring",
+     "anchor": "warehouse",
+     "image": "assets/img/story-site.jpg",
+     "text": "Coatings planned for large areas, loads and vehicle movement.",
+     "problems": "Dusting floors\nForklift wear\nDowntime limits",
+     "included": "Area phasing\nJoint repair\nThick coating\nSafety markings"
+    },
+    {
+     "title": "Garage Coating",
+     "anchor": "garage",
+     "image": "assets/img/blog-marble.jpg",
+     "text": "A tough surface for parking areas exposed to tyres and oil.",
+     "problems": "Oil marks\nTyre wear\nCracked concrete",
+     "included": "Oil removal\nCrack filling\nEpoxy coating\nCuring plan"
+    },
+    {
+     "title": "Repair & Refinishing",
+     "anchor": "repair",
+     "image": "assets/img/work-electrical.jpg",
+     "text": "Restore peeling or scratched epoxy without starting from scratch where possible.",
+     "problems": "Peeling coating\nScratches\nFaded colour",
+     "included": "Damage check\nLocal patching\nSanding\nRecoating"
+    }
+   ],
+   "prices": [
+    {
+     "label": "Residential Epoxy",
+     "price": "On quotation"
+    },
+    {
+     "label": "Commercial & Industrial",
+     "price": "On quotation"
+    },
+    {
+     "label": "Warehouse Flooring",
+     "price": "On quotation"
+    },
+    {
+     "label": "Garage Coating",
+     "price": "On quotation"
+    },
+    {
+     "label": "Repair & Refinishing",
+     "price": "On quotation"
+    }
+   ],
+   "price_note": "The price depends on the size, condition and materials. We confirm it in writing.",
+   "quote_options": "Residential Epoxy\nCommercial & Industrial\nWarehouse Flooring\nGarage Coating\nRepair & Refinishing",
+   "faqs": [
+    {
+     "q": "How long before I can walk on it?",
+     "a": "It depends on the coating system. We give curing times in writing."
+    },
+    {
+     "q": "Can you coat over tiles?",
+     "a": "Sometimes, after checking the condition of the tiles."
+    },
+    {
+     "q": "Is it slippery?",
+     "a": "An anti-slip finish can be added."
+    },
+    {
+     "q": "How do I get a quotation?",
+     "a": "Use the quote builder or WhatsApp us with photos and your location."
+    },
+    {
+     "q": "Which areas do you cover?",
+     "a": "Island-wide in Singapore."
+    },
+    {
+     "q": "Do you handle urgent jobs?",
+     "a": "Yes, call our 24/7 emergency line."
+    }
+   ],
+   "sort": 6,
+   "status": "published"
+  },
+  {
+   "title": "Tile, Parquet & Flooring Solutions",
+   "slug": "flooring",
+   "icon": "grid-3x3-gap",
+   "category": "floor",
+   "card_title": "Tile, Parquet & Flooring Solutions",
+   "image": "assets/img/svc-tile.jpg",
+   "card_points": "Floor Polishing\nParquet Floor Repair\nTile Interior Design\nCement Screeding Services\nFloor & Wall Tile Installation",
+   "more_points": "Floor & Wall Tile Overlay\nConstruct Wall Services",
+   "menu_heading": "Tile & Flooring",
+   "menu_links": "Floor Polishing|polish\nParquet Floor Repair|parquet\nTile Interior Design|tiling\nCement Screeding Services|screed\nFloor & Wall Tile Installation|tiling\nWaterproofing Services|screed\nFloor & Wall Tile Overlay|overlay\nConstruct Wall Services|screed",
+   "hero_image": "assets/img/svc-tile.jpg",
+   "tagline": "Floor polishing, parquet, tiling and screeding.",
+   "overview": "Good floors need a level base and the right finish. We polish, repair, lay and overlay floors and walls in homes and commercial units.",
+   "highlights": "Level base first\nRepair before replace\nFloors and walls\nDust protection",
+   "items": [
+    {
+     "title": "Floor Polishing",
+     "anchor": "polish",
+     "image": "assets/img/blog-marble.jpg",
+     "text": "Bring back shine to marble, parquet and other hard floors.",
+     "problems": "Dull surface\nLight scratches\nEtch marks",
+     "included": "Surface cleaning\nGrinding\nPolishing\nSealing"
+    },
+    {
+     "title": "Parquet Repair",
+     "anchor": "parquet",
+     "image": "assets/img/work-electrical.jpg",
+     "text": "Fix loose, damaged or worn parquet and refresh its finish.",
+     "problems": "Lifting strips\nWater damage\nWorn varnish",
+     "included": "Strip replacement\nSanding\nStaining\nVarnish"
+    },
+    {
+     "title": "Tile Installation",
+     "anchor": "tiling",
+     "image": "assets/img/svc-tile.jpg",
+     "text": "Neat floor and wall tiling with even joints and falls.",
+     "problems": "Cracked tiles\nHollow sound\nUneven floor",
+     "included": "Layout planning\nTile laying\nGrouting\nEdge trims"
+    },
+    {
+     "title": "Tile Overlay",
+     "anchor": "overlay",
+     "image": "assets/img/renov-kitchen.jpg",
+     "text": "Lay new tiles over sound existing ones to save hacking.",
+     "problems": "Dated tiles\nHacking noise\nLong downtime",
+     "included": "Condition check\nBonding primer\nOverlay tiling\nDoor adjustment"
+    },
+    {
+     "title": "Screeding & Walls",
+     "anchor": "screed",
+     "image": "assets/img/renov-team.jpg",
+     "text": "Level cement screed and partition walls ready for finishing.",
+     "problems": "Uneven base\nPoor drainage fall\nNew layout",
+     "included": "Screed laying\nLevelling\nPartition walls\nWet-area waterproofing"
+    }
+   ],
+   "prices": [
+    {
+     "label": "Floor Polishing",
+     "price": "On quotation"
+    },
+    {
+     "label": "Parquet Repair",
+     "price": "On quotation"
+    },
+    {
+     "label": "Tile Installation",
+     "price": "On quotation"
+    },
+    {
+     "label": "Tile Overlay",
+     "price": "On quotation"
+    },
+    {
+     "label": "Screeding & Walls",
+     "price": "On quotation"
+    }
+   ],
+   "price_note": "The price depends on the size, condition and materials. We confirm it in writing.",
+   "quote_options": "Floor Polishing\nParquet Repair\nTile Installation\nTile Overlay\nScreeding & Walls",
+   "faqs": [
+    {
+     "q": "Is overlay always possible?",
+     "a": "No. The existing tiles must be sound and the height must work."
+    },
+    {
+     "q": "Can scratched parquet be saved?",
+     "a": "Often, by sanding and refinishing."
+    },
+    {
+     "q": "Do you supply tiles?",
+     "a": "Tell us your preference when requesting the quote."
+    },
+    {
+     "q": "How do I get a quotation?",
+     "a": "Use the quote builder or WhatsApp us with photos and your location."
+    },
+    {
+     "q": "Which areas do you cover?",
+     "a": "Island-wide in Singapore."
+    },
+    {
+     "q": "Do you handle urgent jobs?",
+     "a": "Yes, call our 24/7 emergency line."
+    }
+   ],
+   "sort": 7,
+   "status": "published"
+  },
+  {
+   "title": "Plumbing Services",
+   "slug": "plumbing",
+   "icon": "wrench-adjustable",
+   "category": "water",
+   "card_title": "Expert Plumbing Services",
+   "image": "assets/img/svc-plumbing.jpg",
+   "card_points": "Leak Detection & Repair\nPipe Installation & Replacement\nDrain Cleaning & Unclogging\nWater Heater Installation & Repair\nBathroom & Kitchen Fixture Installation",
+   "more_points": "",
+   "menu_heading": "Plumbing Services",
+   "menu_links": "Leak Detection & Repair|leak\nPipe Installation|pipe\nDrain Cleaning|drain\nWater Heater Installation|heater\nFixture Installation|fixture",
+   "hero_image": "assets/img/svc-plumbing.jpg",
+   "tagline": "Leaks, blockages, pipes and fixtures.",
+   "overview": "Small leaks grow into costly damage. We find faults, clear drains, replace pipes and install water heaters and fixtures.",
+   "highlights": "Fast fault finding\nHomes and offices\nEmergency call-outs\nPrice confirmed first",
+   "items": [
+    {
+     "title": "Leak Detection & Repair",
+     "anchor": "leak",
+     "image": "assets/img/svc-plumbing.jpg",
+     "text": "Trace and repair leaks before they damage walls and floors.",
+     "problems": "Damp walls\nHigh water bill\nDripping pipes",
+     "included": "Leak tracing\nJoint repair\nSeal replacement\nPressure check"
+    },
+    {
+     "title": "Pipe Installation",
+     "anchor": "pipe",
+     "image": "assets/img/blog-plumb.jpg",
+     "text": "New and replacement pipework for renovations and old systems.",
+     "problems": "Corroded pipes\nLow pressure\nLayout changes",
+     "included": "Pipe survey\nReplacement\nConcealed piping\nTesting"
+    },
+    {
+     "title": "Drain Cleaning",
+     "anchor": "drain",
+     "image": "assets/img/blog-detect.jpg",
+     "text": "Clear blocked sinks, floor traps and drainage lines.",
+     "problems": "Slow draining\nBad smell\nOverflowing trap",
+     "included": "Blockage check\nMechanical clearing\nTrap cleaning\nFlow test"
+    },
+    {
+     "title": "Water Heaters",
+     "anchor": "heater",
+     "image": "assets/img/blog-power.jpg",
+     "text": "Install, repair or replace water heaters safely.",
+     "problems": "No hot water\nLeaking tank\nTripping power",
+     "included": "Fault check\nHeater replacement\nValve fitting\nSafety test"
+    },
+    {
+     "title": "Fixture Installation",
+     "anchor": "fixture",
+     "image": "assets/img/renov-bath.jpg",
+     "text": "Fit taps, basins, toilets and kitchen fixtures neatly.",
+     "problems": "Old taps\nRunning toilet\nLoose basin",
+     "included": "Tap fitting\nBasin install\nToilet replacement\nSealing"
+    }
+   ],
+   "prices": [
+    {
+     "label": "Leak Detection & Repair",
+     "price": "On quotation"
+    },
+    {
+     "label": "Pipe Installation",
+     "price": "On quotation"
+    },
+    {
+     "label": "Drain Cleaning",
+     "price": "On quotation"
+    },
+    {
+     "label": "Water Heaters",
+     "price": "On quotation"
+    },
+    {
+     "label": "Fixture Installation",
+     "price": "On quotation"
+    }
+   ],
+   "price_note": "The price depends on the size, condition and materials. We confirm it in writing.",
+   "quote_options": "Leak Detection & Repair\nPipe Installation\nDrain Cleaning\nWater Heaters\nFixture Installation",
+   "faqs": [
+    {
+     "q": "What should I do for a burst pipe?",
+     "a": "Close the main water valve and call us."
+    },
+    {
+     "q": "Can you clear a choked floor trap?",
+     "a": "Yes. Send a photo so we can prepare."
+    },
+    {
+     "q": "Do you supply fixtures?",
+     "a": "We can fit yours or discuss supply in the quotation."
+    },
+    {
+     "q": "How do I get a quotation?",
+     "a": "Use the quote builder or WhatsApp us with photos and your location."
+    },
+    {
+     "q": "Which areas do you cover?",
+     "a": "Island-wide in Singapore."
+    },
+    {
+     "q": "Do you handle urgent jobs?",
+     "a": "Yes, call our 24/7 emergency line."
+    }
+   ],
+   "sort": 8,
+   "status": "published"
+  },
+  {
+   "title": "Handyman Services",
+   "slug": "handyman",
+   "icon": "tools",
+   "category": "home",
+   "card_title": "Handyman Services",
+   "image": "assets/img/svc-handyman.jpg",
+   "card_points": "General Home Repairs\nInstallation Services\nFurniture Assembly\nPainting & Touch-Up Services\nMinor Plumbing",
+   "more_points": "Electrical Work",
+   "menu_heading": "Handyman Services",
+   "menu_links": "General Home Repairs|repairs\nInstallation Services|install\nFurniture Assembly|furniture\nPainting & Touch-Up|minor\nMinor Plumbing|minor\nElectrical Work|minor",
+   "hero_image": "assets/img/svc-handyman.jpg",
+   "tagline": "Small repairs and installations, done properly.",
+   "overview": "For the jobs that keep piling up. We repair doors and windows, assemble furniture, mount items and handle minor electrical and plumbing work.",
+   "highlights": "Many small jobs in one visit\nHomes and offices\nTools brought along\nClear price first",
+   "items": [
+    {
+     "title": "General Repairs",
+     "anchor": "repairs",
+     "image": "assets/img/svc-handyman.jpg",
+     "text": "Fix the everyday faults around your home in a single visit.",
+     "problems": "Loose hinges\nBroken handles\nSmall damage",
+     "included": "Hinge repair\nHandle replacement\nPatching\nSealant renewal"
+    },
+    {
+     "title": "Installation Services",
+     "anchor": "install",
+     "image": "assets/img/blog-drill.jpg",
+     "text": "Mount and install items securely on the right kind of wall.",
+     "problems": "Heavy items\nUnsure wall type\nHidden pipes",
+     "included": "TV mounting\nShelf installation\nCurtain rails\nConcealed-service check"
+    },
+    {
+     "title": "Furniture Assembly",
+     "anchor": "furniture",
+     "image": "assets/img/renov-team.jpg",
+     "text": "Assemble and adjust furniture for home or office.",
+     "problems": "Flat-pack parts\nWobbly units\nMissing time",
+     "included": "Assembly\nAlignment\nWall anchoring\nPackaging tidy-up"
+    },
+    {
+     "title": "Door & Window Repair",
+     "anchor": "door",
+     "image": "assets/img/blog-door.jpg",
+     "text": "Make sticking or unsafe doors and windows work again.",
+     "problems": "Jammed door\nLoose window\nFaulty lock",
+     "included": "Alignment\nLock replacement\nRivet and hinge repair\nFrame sealing"
+    },
+    {
+     "title": "Painting & Minor Works",
+     "anchor": "minor",
+     "image": "assets/img/blog-window.jpg",
+     "text": "Touch-ups and small plumbing or electrical jobs.",
+     "problems": "Wall marks\nDripping tap\nFaulty fitting",
+     "included": "Paint touch-up\nTap repair\nLight replacement\nFinal check"
+    }
+   ],
+   "prices": [
+    {
+     "label": "General Repairs",
+     "price": "On quotation"
+    },
+    {
+     "label": "Installation Services",
+     "price": "On quotation"
+    },
+    {
+     "label": "Furniture Assembly",
+     "price": "On quotation"
+    },
+    {
+     "label": "Door & Window Repair",
+     "price": "On quotation"
+    },
+    {
+     "label": "Painting & Minor Works",
+     "price": "On quotation"
+    }
+   ],
+   "price_note": "The price depends on the size, condition and materials. We confirm it in writing.",
+   "quote_options": "General Repairs\nInstallation Services\nFurniture Assembly\nDoor & Window Repair\nPainting & Minor Works",
+   "faqs": [
+    {
+     "q": "Is there a minimum job size?",
+     "a": "Ask us when booking; send your full list."
+    },
+    {
+     "q": "Can you do several tasks at once?",
+     "a": "Yes, list them in the form."
+    },
+    {
+     "q": "Do I need to buy the parts?",
+     "a": "Tell us what you already have."
+    },
+    {
+     "q": "How do I get a quotation?",
+     "a": "Use the quote builder or WhatsApp us with photos and your location."
+    },
+    {
+     "q": "Which areas do you cover?",
+     "a": "Island-wide in Singapore."
+    },
+    {
+     "q": "Do you handle urgent jobs?",
+     "a": "Yes, call our 24/7 emergency line."
+    }
+   ],
+   "sort": 9,
+   "status": "published"
+  }
+ ],
+ "posts": [
+  {
+   "title": "Pool Leak in Singapore: Signs, Solutions & Repair Cost",
+   "slug": "leak",
+   "category": "pool",
+   "service": "pool",
+   "image": "assets/img/blog-leak.jpg",
+   "excerpt": "Spot a pool leak, run a bucket test and estimate repair costs.",
+   "status": "published",
+   "published_at": "2026-10-02 09:00:00",
+   "intro": "",
+   "checklist": "",
+   "advice": "",
+   "body": "<p>Because leaks can start in the pool shell, tiles, plumbing or equipment, professional <b>pool leak detection</b> is essential before any repair work begins.</p><div class=\"border rounded-3 p-3 border-warning-subtle\"><b>Need help with a leak right now?</b> Call or WhatsApp <a href=\"{wa}\">{phone}</a> for a free on-site assessment. 24/7 emergency response.</div><h2 id=\"signs\">Signs of a Pool Leak</h2><ul class=\"checks\"><li>Water level dropping faster than normal evaporation</li><li>Cracks in the pool deck, tiles or surrounding structure</li><li>Unusually wet or soggy ground near the pool</li><li>Higher water and chemical costs</li><li>Air bubbles in the return jets, suggesting a suction-side leak</li><li>Cracked or loose tiles at or below the waterline</li></ul><h2 id=\"methods\">Professional Detection Methods</h2><h3 class=\"h5 mt-4\">1. Visual Inspection</h3><p class=\"muted\">A thorough check of tiles, grout lines, fittings, equipment pad and deck for cracks, gaps or damp areas.</p><h3 class=\"h5 mt-4\">2. Pressure Testing</h3><p class=\"muted\">Suction and return lines are isolated and pressurised to find which line is losing pressure, without unnecessary digging.</p><h3 class=\"h5 mt-4\">3. Dye Testing</h3><p class=\"muted\">Coloured dye released near suspected points is drawn into the gap, confirming the location.</p><h3 class=\"h5 mt-4\">4. Acoustic Leak Detection</h3><p class=\"muted\">Listening equipment traces the sound of water escaping from underground pipes.</p><h3 class=\"h5 mt-4\">5. Bucket Test (Preliminary Check)</h3><p class=\"muted\">A simple home test to see whether water loss exceeds normal evaporation.</p><h2 id=\"sources\">Common Sources of Pool Leaks</h2><ul><li class=\"mb-2\"><b>Cracked or delaminated tiles</b> — often linked to failed waterproofing underneath</li><li class=\"mb-2\"><b>Skimmer and return fittings</b> — a very common leak point at the pool wall</li><li class=\"mb-2\"><b>Underground plumbing</b> — cracked or corroded pipes to the pump and filter</li><li class=\"mb-2\"><b>Structural shell cracks</b> — from ground settlement, age or construction issues</li><li class=\"mb-2\"><b>Light niche seals</b> — a frequent, easily overlooked source</li><li class=\"mb-2\"><b>Equipment pad</b> — pump seals, filter housings and valve unions</li></ul><h2 id=\"cost\">Pool Leak Repair Cost (2026 Guide)</h2><div class=\"table-responsive\"><table class=\"table\" id=\"costs\"><thead><tr><th>Service / Repair</th><th>Indicative market range (SGD)</th><th>Notes</th></tr></thead><tbody><tr><td>Leak detection survey</td><td class=\"text-nowrap\">$150 – $600</td><td>Recommended before repair</td></tr><tr><td>Skimmer/return fitting reseal</td><td class=\"text-nowrap\">$150 – $500</td><td>Common, quick fix</td></tr><tr><td>Light niche seal repair</td><td class=\"text-nowrap\">$150 – $400</td><td>Often overlooked</td></tr><tr><td>Tile &amp; waterproofing repair</td><td class=\"text-nowrap\">$800 – $5,000+</td><td>Depends on area</td></tr><tr><td>Underground pipe repair</td><td class=\"text-nowrap\">$500 – $3,000+</td><td>Higher if excavation is needed</td></tr><tr><td>Structural shell crack repair</td><td class=\"text-nowrap\">$1,000 – $6,000+</td><td>Pressure grouting or patch</td></tr><tr><td>Full diagnosis + repair package</td><td class=\"text-nowrap\">$1,000 – $10,000+</td><td>Varies with root cause</td></tr></tbody></table></div><h2 id=\"time\">How Long Does It Take?</h2><ul><li><b>Detection survey:</b> half a day to 1 day</li><li><b>Minor fitting or seal repair:</b> 1–2 days</li><li><b>Tile or waterproofing repair:</b> 3–10 days</li><li><b>Underground plumbing repair:</b> 2–5 days, longer with excavation</li><li><b>Structural crack repair:</b> 3–7 days including curing</li></ul><h2 id=\"why\">Why Choose Monoform</h2><ul class=\"checks\"><li>In-house tiling, waterproofing, plumbing and equipment repair</li><li>Proper leak detection technology</li><li>24/7 emergency pool services</li><li>Transparent, itemised quotations</li><li>Warranty terms stated in writing</li></ul><h2 id=\"faq\">Frequently Asked Questions</h2><details><summary>How much does pool leak detection cost?</summary><p>Typically $150 to $600, depending on methods and pool size. Ask for a written quotation first.</p></details><details><summary>Can a leak be fixed without draining the pool?</summary><p>Some skimmer or light niche reseals can be done with partial draining. Tile, waterproofing and structural repairs generally need partial or full drainage.</p></details><details><summary>How urgent is a leak repair?</summary><p>Fairly urgent. Ongoing leaks can erode soil, damage equipment and cause structural issues.</p></details><details><summary>Do you offer emergency repair?</summary><p>Yes, 24/7 for urgent leaks and pipe bursts.</p></details>"
+  },
+  {
+   "title": "Pool Water Loss: Causes, Fixes & Cost",
+   "slug": "loss",
+   "category": "pool",
+   "service": "pool",
+   "image": "assets/img/blog-loss.jpg",
+   "excerpt": "Compare evaporation with real leakage.",
+   "status": "published",
+   "published_at": "2026-10-02 09:00:00",
+   "intro": "Some water loss is normal in Singapore's heat. A faster drop can point to a leak.",
+   "checklist": "Run a bucket test\nCompare loss with pump on and off\nLook for damp ground near pipes and the deck",
+   "advice": "If the pool drops clearly faster than the bucket, book a leak detection survey.",
+   "body": ""
+  },
+  {
+   "title": "Pool Cracks: Causes, Repair Options & Cost",
+   "slug": "crack",
+   "category": "pool",
+   "service": "pool",
+   "image": "assets/img/blog-crack.jpg",
+   "excerpt": "Cosmetic, waterproofing and structural cracks.",
+   "status": "published",
+   "published_at": "2026-10-02 09:00:00",
+   "intro": "Cracks range from surface crazing to structural movement, and each needs a different repair.",
+   "checklist": "Note width and length\nWatch whether the crack grows\nCheck for water loss or loose tiles",
+   "advice": "Have widening cracks, or cracks that leak, assessed before resurfacing.",
+   "body": ""
+  },
+  {
+   "title": "Pool Waterproofing Issues: Solutions & Cost",
+   "slug": "wproof",
+   "category": "pool",
+   "service": "pool",
+   "image": "assets/img/blog-wproof.jpg",
+   "excerpt": "Signs of failed waterproofing and when to resurface.",
+   "status": "published",
+   "published_at": "2026-10-02 09:00:00",
+   "intro": "Waterproofing under the finish keeps water in the shell. When it fails, tiles and structure suffer.",
+   "checklist": "Loose or hollow tiles\nWhite mineral stains\nDamp walls around the pool",
+   "advice": "Ask whether a local repair is enough or the membrane needs replacing.",
+   "body": ""
+  },
+  {
+   "title": "Pool Pump Problems: Solutions & Repair Cost",
+   "slug": "pump",
+   "category": "pool",
+   "service": "pool",
+   "image": "assets/img/blog-pump.jpg",
+   "excerpt": "Noisy pumps, suction loss and leaking seals.",
+   "status": "published",
+   "published_at": "2026-10-02 09:00:00",
+   "intro": "The pump moves water through the filter, so faults quickly affect water quality.",
+   "checklist": "Unusual noise\nWeak flow at the return jets\nLeaks at seals or unions",
+   "advice": "Switch off a pump that is running dry or overheating and call a technician.",
+   "body": ""
+  },
+  {
+   "title": "Pool Tile Damage: Repair Options & Cost",
+   "slug": "tile",
+   "category": "pool",
+   "service": "pool",
+   "image": "assets/img/blog-tile.jpg",
+   "excerpt": "Regrouting, tile replacement and retiling costs.",
+   "status": "published",
+   "published_at": "2026-10-02 09:00:00",
+   "intro": "Damaged tiles can cut swimmers and let water behind the finish.",
+   "checklist": "Cracked or missing tiles\nHollow sound when tapped\nFailing grout",
+   "advice": "Replace a few tiles early; widespread failure may call for retiling.",
+   "body": ""
+  },
+  {
+   "title": "Pool Water Level Dropping: Causes, Fixes & Cost",
+   "slug": "level",
+   "category": "pool",
+   "service": "pool",
+   "image": "assets/img/blog-level.jpg",
+   "excerpt": "Use the bucket test and find leak sources.",
+   "status": "published",
+   "published_at": "2026-10-02 09:00:00",
+   "intro": "A falling water level is the most common sign of a pool problem.",
+   "checklist": "Mark the level and check after 24 hours\nDo a bucket test\nInspect skimmer, lights and fittings",
+   "advice": "Keep water above the skimmer minimum so the pump does not run dry.",
+   "body": ""
+  },
+  {
+   "title": "Pool Maintenance Cost Singapore [2026]",
+   "slug": "maint",
+   "category": "pool",
+   "service": "pool",
+   "image": "assets/img/blog-maint.jpg",
+   "excerpt": "Monthly maintenance prices and what affects them.",
+   "status": "published",
+   "published_at": "2026-07-25 09:00:00",
+   "intro": "The price of pool maintenance depends on the pool and how it is used.",
+   "checklist": "Pool size and volume\nVisit frequency\nChemicals and parts included",
+   "advice": "Compare quotes by what each visit includes, not the monthly figure alone.",
+   "body": ""
+  },
+  {
+   "title": "Light Installation Cost in Singapore",
+   "slug": "light",
+   "category": "electrical",
+   "service": "electrical",
+   "image": "assets/img/blog-light.jpg",
+   "excerpt": "Prices for replacement and new lighting points.",
+   "status": "published",
+   "published_at": "2026-07-25 09:00:00",
+   "intro": "The cost of light installation depends on the fitting and the wiring it needs.",
+   "checklist": "Number of points\nCeiling type and access\nNew wiring or replacement only",
+   "advice": "Confirm whether the fittings are supplied by you or the contractor.",
+   "body": ""
+  },
+  {
+   "title": "Install Power Socket Singapore Price [2026]",
+   "slug": "socket",
+   "category": "electrical",
+   "service": "electrical",
+   "image": "assets/img/blog-socket.jpg",
+   "excerpt": "New, relocated and concealed socket costs.",
+   "status": "published",
+   "published_at": "2026-07-25 09:00:00",
+   "intro": "A new socket may be a simple swap or need a new circuit.",
+   "checklist": "Where the socket is needed\nWhat it will power\nSurface or concealed wiring",
+   "advice": "High-load appliances may need a dedicated circuit, checked by a qualified electrician.",
+   "body": ""
+  },
+  {
+   "title": "Power Trip Repair Cost Singapore [2026]",
+   "slug": "power",
+   "category": "electrical",
+   "service": "electrical",
+   "image": "assets/img/blog-power.jpg",
+   "excerpt": "Diagnostic fees and common repair costs.",
+   "status": "published",
+   "published_at": "2026-07-25 09:00:00",
+   "intro": "Repeated power trips are a safety warning, not just a nuisance.",
+   "checklist": "Unplug recently used appliances\nNote which breaker trips\nLook for scorch marks or burning smells",
+   "advice": "If it trips again or you smell burning, leave the power off and call an electrician.",
+   "body": ""
+  },
+  {
+   "title": "10 Best Electrician Services in Singapore [2026]",
+   "slug": "elec",
+   "category": "electrical",
+   "service": "electrical",
+   "image": "assets/img/blog-elec.jpg",
+   "excerpt": "Compare licensing, job scope and response time.",
+   "status": "published",
+   "published_at": "2026-07-25 09:00:00",
+   "intro": "Choosing an electrician is about licensing, scope and response time.",
+   "checklist": "Ask who is licensed to certify the work\nGet a written scope\nCheck warranty terms",
+   "advice": "Compare at least two written quotations for larger jobs.",
+   "body": ""
+  },
+  {
+   "title": "Painting Service Singapore Price List [2026]",
+   "slug": "paint",
+   "category": "home",
+   "service": "handyman",
+   "image": "assets/img/blog-paint.jpg",
+   "excerpt": "HDB, condo and landed painting prices.",
+   "status": "published",
+   "published_at": "2026-07-25 09:00:00",
+   "intro": "Painting prices depend on area, surface condition and paint type.",
+   "checklist": "Property type and size\nPeeling, damp or cracks\nNumber of coats and paint brand",
+   "advice": "Fix damp before painting, or the new finish will not last.",
+   "body": ""
+  },
+  {
+   "title": "10 Best Pool Maintenance Companies [2026]",
+   "slug": "pool",
+   "category": "pool",
+   "service": "pool",
+   "image": "assets/img/blog-pool.jpg",
+   "excerpt": "Compare pool maintenance providers.",
+   "status": "published",
+   "published_at": "2026-07-25 09:00:00",
+   "intro": "Pick a pool maintenance provider by what they do on each visit.",
+   "checklist": "Testing and balancing\nFilter and pump checks\nWritten visit records",
+   "advice": "Ask how urgent breakdowns are handled between visits.",
+   "body": ""
+  },
+  {
+   "title": "5 Best Roof Repair Services [2026]",
+   "slug": "roof",
+   "category": "home",
+   "service": "handyman",
+   "image": "assets/img/blog-roof.jpg",
+   "excerpt": "Protect your home from a leaking roof.",
+   "status": "published",
+   "published_at": "2026-04-11 09:00:00",
+   "intro": "Roof leaks often show far from where water actually enters.",
+   "checklist": "Ceiling stains\nCracked or slipped tiles\nBlocked gutters",
+   "advice": "Avoid climbing on a wet roof; send photos from the ground and book an inspection.",
+   "body": ""
+  },
+  {
+   "title": "5 Best Rooftop Waterproofing Services [2026]",
+   "slug": "rooftop",
+   "category": "waterproofing",
+   "service": "waterproofing",
+   "image": "assets/img/blog-rooftop.jpg",
+   "excerpt": "Keep your rooftop protected.",
+   "status": "published",
+   "published_at": "2026-04-11 09:00:00",
+   "intro": "Flat rooftops face sun and heavy rain, so coatings wear over time.",
+   "checklist": "Ponding water\nBlistered or split membrane\nLeaks in rooms below",
+   "advice": "Drainage should be checked together with the coating.",
+   "body": ""
+  },
+  {
+   "title": "5 Best Basement Waterproofing Services [2026]",
+   "slug": "basement",
+   "category": "waterproofing",
+   "service": "waterproofing",
+   "image": "assets/img/blog-basement.jpg",
+   "excerpt": "Prevent water damage in lower levels.",
+   "status": "published",
+   "published_at": "2026-04-11 09:00:00",
+   "intro": "Basement water usually comes through walls, joints or the floor under pressure.",
+   "checklist": "Damp patches\nWhite salt deposits\nMusty smell",
+   "advice": "Find the water path first; paint alone will not stop seepage.",
+   "body": ""
+  },
+  {
+   "title": "5 Best Window Repair Handyman [2026]",
+   "slug": "window",
+   "category": "home",
+   "service": "handyman",
+   "image": "assets/img/blog-window.jpg",
+   "excerpt": "Handyman services for window repair.",
+   "status": "published",
+   "published_at": "2026-04-11 09:00:00",
+   "intro": "Window faults affect safety as well as comfort.",
+   "checklist": "Loose hinges or rivets\nWater entry at the frame\nStiff or broken handles",
+   "advice": "Stop using a loose window until it is repaired.",
+   "body": ""
+  },
+  {
+   "title": "5 Best Appliances Repair Handyman [2026]",
+   "slug": "appliance",
+   "category": "home",
+   "service": "handyman",
+   "image": "assets/img/blog-appliance.jpg",
+   "excerpt": "Appliance repair handyman services.",
+   "status": "published",
+   "published_at": "2026-04-11 09:00:00",
+   "intro": "Clear details help a technician arrive with the right parts.",
+   "checklist": "Brand and model\nWhat happens and when\nError codes",
+   "advice": "Unplug an appliance that sparks or smells of burning.",
+   "body": ""
+  },
+  {
+   "title": "5 Best Door Repair Handyman [2026]",
+   "slug": "door",
+   "category": "home",
+   "service": "handyman",
+   "image": "assets/img/blog-door.jpg",
+   "excerpt": "Door repair handyman services.",
+   "status": "published",
+   "published_at": "2026-04-11 09:00:00",
+   "intro": "A sticking or unsafe door can usually be repaired rather than replaced.",
+   "checklist": "Alignment and hinges\nLock and handle\nSwelling from moisture",
+   "advice": "Say whether it is a wooden, sliding or security door when booking.",
+   "body": ""
+  },
+  {
+   "title": "5 Best Drilling & Installation Handyman [2026]",
+   "slug": "drill",
+   "category": "home",
+   "service": "handyman",
+   "image": "assets/img/blog-drill.jpg",
+   "excerpt": "Need something mounted securely?",
+   "status": "published",
+   "published_at": "2026-04-11 09:00:00",
+   "intro": "Mounting items safely depends on the wall and what is behind it.",
+   "checklist": "Wall material\nWeight of the item\nHidden pipes or cables",
+   "advice": "Ask the installer to check for concealed services before drilling.",
+   "body": ""
+  },
+  {
+   "title": "5 Best Marble Polishing Handyman [2026]",
+   "slug": "marble",
+   "category": "home",
+   "service": "handyman",
+   "image": "assets/img/blog-marble.jpg",
+   "excerpt": "Restore the elegance of marble flooring.",
+   "status": "published",
+   "published_at": "2026-04-11 09:00:00",
+   "intro": "Polishing restores shine to dull or lightly scratched marble.",
+   "checklist": "Etch marks\nDeep scratches\nPrevious sealant",
+   "advice": "Avoid acidic cleaners, which dull the surface.",
+   "body": ""
+  },
+  {
+   "title": "10 Best Waterproofing Contractors [2026]",
+   "slug": "flat",
+   "category": "waterproofing",
+   "service": "waterproofing",
+   "image": "assets/img/blog-flat.jpg",
+   "excerpt": "Contractors compared on experience and pricing.",
+   "status": "published",
+   "published_at": "2026-03-19 09:00:00",
+   "intro": "Compare waterproofing contractors on diagnosis, method and warranty.",
+   "checklist": "Site inspection before quoting\nNamed materials and layers\nWritten warranty",
+   "advice": "A very low quote may cover only a surface coat.",
+   "body": ""
+  },
+  {
+   "title": "10 Best Epoxy Flooring Contractors [2026]",
+   "slug": "epoxy",
+   "category": "home",
+   "service": "handyman",
+   "image": "assets/img/blog-epoxy.jpg",
+   "excerpt": "Durable and stylish epoxy flooring.",
+   "status": "published",
+   "published_at": "2026-03-18 09:00:00",
+   "intro": "A good epoxy floor depends more on preparation than on the top coat.",
+   "checklist": "Surface grinding and repairs\nMoisture check\nCoating thickness and curing time",
+   "advice": "Ask when the floor can take foot and vehicle traffic.",
+   "body": ""
+  },
+  {
+   "title": "10 Best Plumbing Companies [2026]",
+   "slug": "plumb",
+   "category": "home",
+   "service": "handyman",
+   "image": "assets/img/blog-plumb.jpg",
+   "excerpt": "Shortlisted plumbing companies.",
+   "status": "published",
+   "published_at": "2026-03-17 09:00:00",
+   "intro": "Choose a plumber who explains the fault and prices it clearly.",
+   "checklist": "Response time\nWritten quotation\nWarranty on parts and labour",
+   "advice": "Know where your main water valve is before an emergency.",
+   "body": ""
+  }
+ ],
+ "pages": [
+  {
+   "title": "Home",
+   "slug": "home",
+   "template": "system",
+   "status": "published",
+   "show_form": 0,
+   "show_coverage": 1,
+   "meta_title": "Construction & Renovation Contractor in Singapore",
+   "meta_description": "",
+   "sections": [
+    [
+     "hero_home",
+     {
+      "kicker": "Monoform Construction",
+      "title": "Construction\n& Renovation\nContractor",
+      "text": "Looking for a contractor in Singapore? Monoform Construction provides Swimming Pool, Electrical, Complete Renovation, Painting, Waterproofing, Epoxy Floor, Tile, Parquet & Flooring, Plumbing and Handyman Services for HDB flats, condominiums, landed properties and commercial offices across Singapore.",
+      "pills": [
+       {
+        "icon": "tag",
+        "text": "Affordable Pricing"
+       },
+       {
+        "icon": "patch-check",
+        "text": "Written Quotation"
+       },
+       {
+        "icon": "wrench",
+        "text": "Expert Services"
+       },
+       {
+        "icon": "lightning",
+        "text": "Fast Response"
+       }
+      ],
+      "tagline": "Monoform Construction Pte. Ltd. • UEN {uen}",
+      "buttons": [
+       {
+        "icon": "envelope-fill",
+        "label": "Get a FREE Quote",
+        "url": "#contact",
+        "style": "gold"
+       },
+       {
+        "icon": "telephone-fill",
+        "label": "Call Us",
+        "url": "{tel}",
+        "style": "ghost"
+       }
+      ],
+      "stats": [
+       {
+        "value": "9",
+        "label": "Service categories"
+       },
+       {
+        "value": "24/7",
+        "label": "Emergency line"
+       },
+       {
+        "value": "SG",
+        "label": "Island-wide"
+       }
+      ],
+      "slides": [
+       {
+        "image": "assets/img/renov-team.jpg",
+        "title": "Team installing ceiling works"
+       },
+       {
+        "image": "assets/img/hero-pool.jpg",
+        "title": "Technician cleaning a rooftop pool"
+       },
+       {
+        "image": "assets/img/hero-team.jpg",
+        "title": "Team working on a home renovation"
+       }
+      ],
+      "chip_title": "Registered Company",
+      "chip_text": "UEN {uen}"
+     }
+    ],
+    [
+     "service_cards",
+     {
+      "kicker": "Our Services",
+      "title": "Your Trusted Contractor in Singapore",
+      "text": "Fast, reliable and skilled: Swimming Pool Services, Electrical Services, Complete Renovation and more. Available island-wide, 24/7.",
+      "anchor": "services",
+      "style": "b",
+      "button": "View All Services"
+     }
+    ],
+    [
+     "why",
+     {
+      "anchor": "",
+      "style": "a",
+      "kicker": "Why choose us",
+      "title": "One *Contractor* for Every Project",
+      "text": "We deliver fast, reliable and skilled renovation and handyman services, from leaky pipes and epoxy flooring to full home makeovers.",
+      "image": "assets/img/why-worker.jpg",
+      "items": [
+       {
+        "icon": "shield-check",
+        "title": "Registered Singapore Company",
+        "text": "UEN {uen}. Civil engineering general contractor."
+       },
+       {
+        "icon": "stopwatch",
+        "title": "Fast Response, Island-Wide",
+        "text": "Available across Singapore with quick turnaround and no hidden after-hours surcharges."
+       },
+       {
+        "icon": "tools",
+        "title": "Multi-Service Renovation Experts",
+        "text": "Plumbing, epoxy flooring, waterproofing, carpentry, hacking, partition, false ceiling, painting and full renovation."
+       },
+       {
+        "icon": "cash-coin",
+        "title": "Transparent, Upfront Pricing",
+        "text": "Free quotation, no hidden costs and competitive rates."
+       },
+       {
+        "icon": "check2-square",
+        "title": "Safety-First Planning",
+        "text": "We plan access, protection and permits before work starts."
+       },
+       {
+        "icon": "star",
+        "title": "Careful Handover",
+        "text": "We check the completed work with you before closing the job."
+       }
+      ]
+     }
+    ],
+    [
+     "emergency",
+     {
+      "title": "24/7 Emergency Services in Singapore",
+      "text": "Fast response, clear pricing and island-wide service."
+     }
+    ],
+    [
+     "steps",
+     {
+      "kicker": "How it works",
+      "title": "Getting Professional Handyman Services is Easy",
+      "text": "From your first enquiry to project completion, a fast, transparent and hassle-free process.",
+      "anchor": "",
+      "style": "b",
+      "items": [
+       {
+        "icon": "telephone-fill",
+        "title": "Contact Us",
+        "text": "Call, WhatsApp or submit the form anytime. Tell us about your project and location."
+       },
+       {
+        "icon": "file-earmark-text",
+        "title": "Receive a Free Quote",
+        "text": "A clear, transparent quotation with no hidden costs before any work begins."
+       },
+       {
+        "icon": "calendar-check",
+        "title": "Schedule Your Visit",
+        "text": "Choose a date and time. Our team arrives on time and prepared."
+       },
+       {
+        "icon": "check-lg",
+        "title": "Job Completed",
+        "text": "Completed safely and inspected to ensure your satisfaction."
+       }
+      ]
+     }
+    ],
+    [
+     "fix_grid",
+     {
+      "kicker": "Emergency services",
+      "title": "What We're Ready to Fix *Anytime*",
+      "text": "",
+      "anchor": "",
+      "style": "a",
+      "big": "24/7",
+      "small": "EMERGENCY",
+      "left": [
+       {
+        "icon": "wrench-adjustable",
+        "label": "Plumbing Services",
+        "url": "?service=Plumbing#contact",
+        "style": "gold"
+       },
+       {
+        "icon": "lightning-charge",
+        "label": "Electrical Services",
+        "url": "?service=Electrical#contact",
+        "style": "gold"
+       },
+       {
+        "icon": "droplet",
+        "label": "Waterproofing Services",
+        "url": "?service=Waterproofing#contact",
+        "style": "gold"
+       },
+       {
+        "icon": "hammer",
+        "label": "Handyman Services",
+        "url": "?service=Handyman#contact",
+        "style": "gold"
+       }
+      ],
+      "right": [
+       {
+        "icon": "door-closed",
+        "label": "Electric Gate Services",
+        "url": "?service=Electric%20Gate#contact",
+        "style": "gold"
+       },
+       {
+        "icon": "bricks",
+        "label": "Partition & Ceiling",
+        "url": "?service=Partition%20%26%20Ceiling#contact",
+        "style": "gold"
+       },
+       {
+        "icon": "house-gear",
+        "label": "Complete Renovation",
+        "url": "services/renovation",
+        "style": "gold"
+       },
+       {
+        "icon": "cone-striped",
+        "label": "Hacking",
+        "url": "?service=Hacking#contact",
+        "style": "gold"
+       }
+      ]
+     }
+    ],
+    [
+     "videos",
+     {
+      "kicker": "Watch",
+      "title": "Our Service *Videos*",
+      "text": "Swipe through, filter by type, or switch to the grid view.",
+      "anchor": "works",
+      "style": "b",
+      "items": [
+       {
+        "title": "Pool Maintenance & Cleaning",
+        "youtube": "",
+        "image": "assets/img/blog-leak.jpg",
+        "category": "Pool"
+       },
+       {
+        "title": "Pool Waterproofing",
+        "youtube": "",
+        "image": "assets/img/blog-wproof.jpg",
+        "category": "Pool"
+       },
+       {
+        "title": "Ceiling & Carpentry Works",
+        "youtube": "",
+        "image": "assets/img/renov-team.jpg",
+        "category": "Home"
+       },
+       {
+        "title": "Epoxy Floor Coating",
+        "youtube": "",
+        "image": "assets/img/blog-epoxy.jpg",
+        "category": "Home"
+       },
+       {
+        "title": "Rooftop Waterproofing",
+        "youtube": "",
+        "image": "assets/img/blog-rooftop.jpg",
+        "category": "Waterproofing"
+       },
+       {
+        "title": "Roof Repair",
+        "youtube": "",
+        "image": "assets/img/blog-roof.jpg",
+        "category": "Waterproofing"
+       },
+       {
+        "title": "Home Painting",
+        "youtube": "",
+        "image": "assets/img/blog-paint.jpg",
+        "category": "Home"
+       },
+       {
+        "title": "Pool Pump Servicing",
+        "youtube": "",
+        "image": "assets/img/blog-pump.jpg",
+        "category": "Pool"
+       }
+      ]
+     }
+    ],
+    [
+     "gallery_slider",
+     {
+      "kicker": "Gallery",
+      "title": "Our Service *Gallery*",
+      "text": "Illustrative photos of the work we take on. Tap to enlarge.",
+      "anchor": "",
+      "style": "a",
+      "items": [
+       {
+        "image": "assets/img/work-electrical.jpg",
+        "title": "Electrical Works",
+        "text": "Installation, rewiring & troubleshooting"
+       },
+       {
+        "image": "assets/img/blog-epoxy.jpg",
+        "title": "Epoxy Floor",
+        "text": "Residential & commercial epoxy coating"
+       },
+       {
+        "image": "assets/img/svc-tile.jpg",
+        "title": "Tile Installation",
+        "text": "Floor & wall tile design and installation"
+       },
+       {
+        "image": "assets/img/svc-plumbing.jpg",
+        "title": "Plumbing Services",
+        "text": "Leak repair, pipe installation & more"
+       },
+       {
+        "image": "assets/img/blog-roof.jpg",
+        "title": "Roof Repair",
+        "text": "Tile and waterproofing repair"
+       },
+       {
+        "image": "assets/img/blog-wproof.jpg",
+        "title": "Pool Services",
+        "text": "Waterproofing and maintenance"
+       },
+       {
+        "image": "assets/img/blog-drill.jpg",
+        "title": "Carpentry",
+        "text": "Drilling and installation"
+       }
+      ]
+     }
+    ],
+    [
+     "enquiry_form",
+     {}
+    ],
+    [
+     "commitments",
+     {
+      "kicker": "Our promise",
+      "title": "Our *Commitments*",
+      "text": "",
+      "anchor": "",
+      "style": "b",
+      "seal_big": "M",
+      "seal_small": "COMMITMENT",
+      "items": [
+       {
+        "icon": "hand-thumbs-up",
+        "title": "Careful workmanship",
+        "text": ""
+       },
+       {
+        "icon": "tags",
+        "title": "Clear pricing before work starts.",
+        "text": ""
+       },
+       {
+        "icon": "headset",
+        "title": "Excellent customer support.",
+        "text": ""
+       },
+       {
+        "icon": "lightning-charge",
+        "title": "Fast and efficient services.",
+        "text": ""
+       }
+      ]
+     }
+    ],
+    [
+     "read_more",
+     {
+      "anchor": "",
+      "style": "a",
+      "intro": "<p>Handling home repairs, renovations or pool services yourself can be risky, and unskilled contractors may lead to costly repairs. We balance professional workmanship and cost efficiency, keeping your HDB flat, condo, landed property and pool safe, functional and beautiful.</p><p>Our skilled handymen in Singapore deliver a wide range of services, including:</p>",
+      "items": [
+       {
+        "title": "Handyman Services & Minor Repairs",
+        "text": "general maintenance to urgent repair."
+       },
+       {
+        "title": "Plumbing & Plumbing Repair",
+        "text": "leaky faucets, water heaters and full plumbing systems."
+       },
+       {
+        "title": "Electrical Work",
+        "text": "repair, installations and safe electrical work for homes and businesses."
+       },
+       {
+        "title": "Painting Service",
+        "text": "interior and exterior painting, including walls, furniture and fixtures."
+       },
+       {
+        "title": "Door Repair & Installation",
+        "text": "sliding, wooden and security doors."
+       },
+       {
+        "title": "Furniture & Carpentry",
+        "text": "furniture assembly, TV consoles, dining chairs and custom carpentry."
+       },
+       {
+        "title": "Installation Service",
+        "text": "window repair, water heater and other installations."
+       },
+       {
+        "title": "Home Renovation",
+        "text": "HDB, condo, bathroom and kitchen renovation, space planning and full home projects."
+       },
+       {
+        "title": "Swimming Pool Services",
+        "text": "maintenance, repair, pump and filter repair, Jacuzzi, water feature and pond filtration."
+       },
+       {
+        "title": "Maintenance & Renovation Support",
+        "text": "renovation timelines, permits, costs and project management."
+       },
+       {
+        "title": "Interior Upgrades & Modern Living",
+        "text": "tailored solutions for HDB, resale flats and landed or condo units."
+       }
+      ],
+      "outro": "We work with homeowners, HDB flats, landed property and condos, with quality workmanship and attention to detail."
+     }
+    ],
+    [
+     "faq",
+     {
+      "kicker": "Help",
+      "title": "Frequently Asked Questions",
+      "text": "",
+      "anchor": "",
+      "style": "b",
+      "search": 1,
+      "items": [
+       {
+        "q": "How long does a full renovation take?",
+        "a": "Typically 8–12 weeks. Smaller HDB flats may take 6–8 weeks; larger condos or landed homes 12–20 weeks."
+       },
+       {
+        "q": "How much will my renovation cost?",
+        "a": "It depends on size and scope. Use our quote builder."
+       },
+       {
+        "q": "Do you provide warranties?",
+        "a": "Any warranty terms are stated in your written quotation."
+       },
+       {
+        "q": "Are you licensed and insured?",
+        "a": "Monoform Construction Pte. Ltd. is registered in Singapore (UEN {uen}). Ask us about the licences and insurance needed for your job."
+       },
+       {
+        "q": "Do you handle swimming pool maintenance and repairs?",
+        "a": "Yes, including maintenance, leak repair, pumps and filters."
+       },
+       {
+        "q": "What does your waterproofing service include?",
+        "a": "Roof, bathroom, basement, balcony and external wall waterproofing."
+       },
+       {
+        "q": "Can you install epoxy flooring and how durable is it?",
+        "a": "Yes, for homes, garages and warehouses. Durability depends on the coating system and use."
+       },
+       {
+        "q": "Will electrical works comply with regulations?",
+        "a": "Electrical work should follow Singapore regulations. Ask us who will carry out and certify your job."
+       },
+       {
+        "q": "How do I schedule a consultation or get a quote?",
+        "a": "Call, WhatsApp or send the form on this page."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "title": "About Us",
+   "slug": "about",
+   "template": "system",
+   "status": "published",
+   "show_form": 1,
+   "show_coverage": 1,
+   "meta_title": "",
+   "meta_description": "",
+   "sections": [
+    [
+     "page_hero",
+     {
+      "kicker": "About Monoform Construction",
+      "title": "Building With Clear Standards",
+      "text": "A Singapore construction company focused on careful work, clear pricing and straight communication.",
+      "image": "assets/img/svc-handyman.jpg",
+      "buttons": [],
+      "stats": []
+     }
+    ],
+    [
+     "subnav",
+     {
+      "items": [
+       {
+        "label": "Our Story",
+        "url": "#story"
+       },
+       {
+        "label": "Team & Values",
+        "url": "#team"
+       },
+       {
+        "label": "Core Values",
+        "url": "#values"
+       },
+       {
+        "label": "Why Us",
+        "url": "#why"
+       },
+       {
+        "label": "Videos",
+        "url": "#works"
+       },
+       {
+        "label": "FAQ",
+        "url": "#faq"
+       }
+      ]
+     }
+    ],
+    [
+     "story",
+     {
+      "anchor": "story",
+      "style": "a",
+      "kicker": "Our story",
+      "title": "Building Dreams, *Creating Legacies*",
+      "text": "Monoform Construction Pte. Ltd. is a Singapore company (UEN {uen}) registered for civil engineering general contracting. We take on construction, renovation and maintenance work with clear scopes and durable finishes.\nOur process begins with a site assessment and consultation. We provide detailed estimates, workable timelines and clear milestones, with follow-up after handover.",
+      "badges": [
+       {
+        "icon": "trophy",
+        "title": "Clear Communication",
+        "text": "Updates at each stage"
+       },
+       {
+        "icon": "stars",
+        "title": "Premium Quality",
+        "text": "Fine materials and methods"
+       }
+      ],
+      "image1": "assets/img/story-handshake.jpg",
+      "image2": "assets/img/story-site.jpg",
+      "card_value": "SG",
+      "card_label": "Based in Singapore"
+     }
+    ],
+    [
+     "tabs",
+     {
+      "kicker": "Who we are",
+      "title": "Team & *Values*",
+      "text": "",
+      "anchor": "team",
+      "style": "b",
+      "items": [
+       {
+        "icon": "people",
+        "title": "Our Team",
+        "text": "We plan, coordinate and carry out construction and renovation work, with close attention to safety and quality at every stage."
+       },
+       {
+        "icon": "chat-heart",
+        "title": "Our Beliefs",
+        "text": "Honesty, clear communication and craftsmanship: transparent pricing, agreed milestones, and following up after the job."
+       },
+       {
+        "icon": "bullseye",
+        "title": "Our Mission",
+        "text": "To deliver exceptional renovation and handyman services that transform spaces and exceed expectations, through integrity and superior craftsmanship."
+       },
+       {
+        "icon": "eye",
+        "title": "Our Vision",
+        "text": "To be the most trusted and innovative home services company in Singapore, committed to excellence and sustainability."
+       }
+      ]
+     }
+    ],
+    [
+     "flip_cards",
+     {
+      "kicker": "Core values",
+      "title": "What Drives Us *Forward*",
+      "text": "The principles that guide every decision we make.",
+      "anchor": "values",
+      "style": "a",
+      "items": [
+       {
+        "title": "Excellence",
+        "text": "We pursue perfection in every detail, so our work stands the test of time."
+       },
+       {
+        "title": "Transparency",
+        "text": "Honest and clear pricing, ethical practices and reliable service."
+       },
+       {
+        "title": "Innovation",
+        "text": "New techniques, while respecting traditional craftsmanship."
+       },
+       {
+        "title": "Customer Focus",
+        "text": "We listen, understand and tailor solutions to your vision."
+       },
+       {
+        "title": "Quality",
+        "text": "No compromises on materials or workmanship."
+       },
+       {
+        "title": "Reliability",
+        "text": "On-time delivery and consistent communication."
+       }
+      ]
+     }
+    ],
+    [
+     "cards",
+     {
+      "kicker": "Why choose us",
+      "title": "The Monoform *Advantage*",
+      "text": "",
+      "anchor": "why",
+      "style": "b",
+      "items": [
+       {
+        "icon": "tools",
+        "title": "Expert Craftsmen",
+        "text": "Hands-on care for every trade we take on."
+       },
+       {
+        "icon": "lightning-charge",
+        "title": "Fast Response",
+        "text": "24/7 emergency availability and quick turnaround."
+       },
+       {
+        "icon": "gem",
+        "title": "Premium Quality",
+        "text": "Quality materials from trusted suppliers."
+       },
+       {
+        "icon": "shield-check",
+        "title": "Written Scope",
+        "text": "You approve the scope and price first."
+       },
+       {
+        "icon": "cash-coin",
+        "title": "Transparent Pricing",
+        "text": "Clear pricing with no hidden costs."
+       },
+       {
+        "icon": "chat-dots",
+        "title": "Island-Wide",
+        "text": "Serving homes and businesses across Singapore."
+       }
+      ]
+     }
+    ],
+    [
+     "tabs",
+     {
+      "kicker": "Project journey",
+      "title": "How a Project *Moves*",
+      "text": "Select each stage.",
+      "anchor": "",
+      "style": "a",
+      "items": [
+       {
+        "icon": "search",
+        "title": "Site Assessment",
+        "text": "We review the site, understand the scope and agree on access, materials and timeline."
+       },
+       {
+        "icon": "shield-shaded",
+        "title": "Preparation",
+        "text": "Protection, setup and practical planning before active work starts."
+       },
+       {
+        "icon": "hammer",
+        "title": "Work in Progress",
+        "text": "Our team carries out the work and keeps you updated on milestones."
+       },
+       {
+        "icon": "check2-circle",
+        "title": "Completed Handover",
+        "text": "The finished result is cleaned up and prepared for your review."
+       }
+      ]
+     }
+    ],
+    [
+     "gallery_grid",
+     {
+      "style": "a",
+      "items": [
+       {
+        "image": "assets/img/renov-kitchen.jpg",
+        "title": "Site assessment",
+        "text": ""
+       },
+       {
+        "image": "assets/img/blog-drill.jpg",
+        "title": "Preparation",
+        "text": ""
+       },
+       {
+        "image": "assets/img/svc-handyman.jpg",
+        "title": "Work in progress",
+        "text": ""
+       },
+       {
+        "image": "assets/img/renov-kitchen2.jpg",
+        "title": "Completed handover",
+        "text": ""
+       }
+      ]
+     }
+    ],
+    [
+     "videos",
+     {
+      "kicker": "Watch",
+      "title": "Our Service *Videos*",
+      "text": "Swipe through, filter by type, or switch to the grid view.",
+      "anchor": "works",
+      "style": "b",
+      "items": [
+       {
+        "title": "Pool Maintenance & Cleaning",
+        "youtube": "",
+        "image": "assets/img/blog-leak.jpg",
+        "category": "Pool"
+       },
+       {
+        "title": "Pool Waterproofing",
+        "youtube": "",
+        "image": "assets/img/blog-wproof.jpg",
+        "category": "Pool"
+       },
+       {
+        "title": "Ceiling & Carpentry Works",
+        "youtube": "",
+        "image": "assets/img/renov-team.jpg",
+        "category": "Home"
+       },
+       {
+        "title": "Epoxy Floor Coating",
+        "youtube": "",
+        "image": "assets/img/blog-epoxy.jpg",
+        "category": "Home"
+       },
+       {
+        "title": "Rooftop Waterproofing",
+        "youtube": "",
+        "image": "assets/img/blog-rooftop.jpg",
+        "category": "Waterproofing"
+       },
+       {
+        "title": "Roof Repair",
+        "youtube": "",
+        "image": "assets/img/blog-roof.jpg",
+        "category": "Waterproofing"
+       },
+       {
+        "title": "Home Painting",
+        "youtube": "",
+        "image": "assets/img/blog-paint.jpg",
+        "category": "Home"
+       },
+       {
+        "title": "Pool Pump Servicing",
+        "youtube": "",
+        "image": "assets/img/blog-pump.jpg",
+        "category": "Pool"
+       }
+      ]
+     }
+    ],
+    [
+     "cta",
+     {
+      "title": "Ready to Transform Your Space?",
+      "text": "Contact us today for a free consultation and quote."
+     }
+    ],
+    [
+     "commitments",
+     {
+      "kicker": "Our promise",
+      "title": "Our *Commitments*",
+      "text": "",
+      "anchor": "",
+      "style": "b",
+      "seal_big": "M",
+      "seal_small": "COMMITMENT",
+      "items": [
+       {
+        "icon": "hand-thumbs-up",
+        "title": "Careful workmanship",
+        "text": ""
+       },
+       {
+        "icon": "tags",
+        "title": "Clear pricing before work starts.",
+        "text": ""
+       },
+       {
+        "icon": "headset",
+        "title": "Excellent customer support.",
+        "text": ""
+       },
+       {
+        "icon": "lightning-charge",
+        "title": "Fast and efficient services.",
+        "text": ""
+       }
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "kicker": "Help",
+      "title": "Frequently Asked Questions",
+      "text": "",
+      "anchor": "faq",
+      "style": "a",
+      "search": 0,
+      "items": [
+       {
+        "q": "How do you price a renovation?",
+        "a": "After a site visit we give a written quotation based on scope, materials and timeline."
+       },
+       {
+        "q": "Do you offer a warranty?",
+        "a": "Any warranty terms are stated in your written quotation."
+       },
+       {
+        "q": "Do you provide a clear price before work begins?",
+        "a": "Yes, you approve the quotation first."
+       },
+       {
+        "q": "Which areas in Singapore do you serve?",
+        "a": "Island-wide."
+       },
+       {
+        "q": "Can you work with HDB, condo, landed and commercial properties?",
+        "a": "Yes."
+       },
+       {
+        "q": "Do I need to be on site during the work?",
+        "a": "Not always. We agree access arrangements with you beforehand."
+       },
+       {
+        "q": "Will you protect the surrounding area?",
+        "a": "Yes, protection is set up before work starts."
+       },
+       {
+        "q": "Do you clean up after completion?",
+        "a": "Yes, we tidy the work zone before handover."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Services",
+   "slug": "services",
+   "template": "system",
+   "status": "published",
+   "show_form": 1,
+   "show_coverage": 1,
+   "meta_title": "",
+   "meta_description": "",
+   "sections": [
+    [
+     "page_hero",
+     {
+      "kicker": "",
+      "title": "Our Services",
+      "text": "Construction, renovation and maintenance for homes and businesses across Singapore.",
+      "image": "assets/img/story-site.jpg",
+      "buttons": [],
+      "stats": []
+     }
+    ],
+    [
+     "service_list",
+     {
+      "anchor": "",
+      "style": "a"
+     }
+    ],
+    [
+     "steps",
+     {
+      "kicker": "Process",
+      "title": "How It *Works*",
+      "text": "",
+      "anchor": "",
+      "style": "b",
+      "items": [
+       {
+        "icon": "telephone-fill",
+        "title": "Tell us",
+        "text": "Send the job details and photos."
+       },
+       {
+        "icon": "file-earmark-text",
+        "title": "Get a quote",
+        "text": "We confirm scope and price in writing."
+       },
+       {
+        "icon": "calendar-check",
+        "title": "We visit",
+        "text": "Our team arrives at the agreed time."
+       },
+       {
+        "icon": "check-lg",
+        "title": "Handover",
+        "text": "We check the work and clean up."
+       }
+      ]
+     }
+    ],
+    [
+     "cta",
+     {
+      "title": "Ready to Transform Your Space?",
+      "text": "Contact us today for a free consultation and quote."
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Blog",
+   "slug": "blog",
+   "template": "system",
+   "status": "published",
+   "show_form": 1,
+   "show_coverage": 1,
+   "meta_title": "",
+   "meta_description": "",
+   "sections": [
+    [
+     "page_hero",
+     {
+      "kicker": "Our blog",
+      "title": "Insights & Updates",
+      "text": "Expert advice, renovation tips and the latest news from Monoform Construction.",
+      "image": "assets/img/blog-pool.jpg",
+      "buttons": [],
+      "stats": []
+     }
+    ],
+    [
+     "blog_list",
+     {
+      "style": "a",
+      "anchor": ""
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Contact",
+   "slug": "contact",
+   "template": "system",
+   "status": "published",
+   "show_form": 0,
+   "show_coverage": 1,
+   "meta_title": "",
+   "meta_description": "",
+   "sections": [
+    [
+     "page_hero",
+     {
+      "kicker": "Contact",
+      "title": "Let's Talk About Your Project",
+      "text": "Call, WhatsApp, email or send the form.",
+      "image": "assets/img/svc-plumbing.jpg",
+      "buttons": [],
+      "stats": []
+     }
+    ],
+    [
+     "contact_cards",
+     {
+      "style": "a",
+      "anchor": "",
+      "picker": 1
+     }
+    ],
+    [
+     "enquiry_form",
+     {}
+    ],
+    [
+     "map",
+     {}
+    ],
+    [
+     "faq",
+     {
+      "style": "a",
+      "kicker": "Help",
+      "title": "Frequently Asked Questions",
+      "search": 0,
+      "items": [
+       {
+        "q": "How fast will you reply?",
+        "a": "We aim to reply within 24 hours. For emergencies, call."
+       },
+       {
+        "q": "What should I include?",
+        "a": "Your location, a short description and photos."
+       },
+       {
+        "q": "Which areas do you cover?",
+        "a": "Island-wide in Singapore."
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "menus": [
+  {
+   "location": "header",
+   "label": "Home",
+   "url": "/",
+   "type": "link",
+   "icon": "house",
+   "active": 1
+  },
+  {
+   "location": "header",
+   "label": "About",
+   "url": "about",
+   "type": "link",
+   "icon": "info-circle",
+   "active": 1
+  },
+  {
+   "location": "header",
+   "label": "Services",
+   "url": "services",
+   "type": "services",
+   "icon": "grid",
+   "active": 1
+  },
+  {
+   "location": "header",
+   "label": "Blog",
+   "url": "blog",
+   "type": "link",
+   "icon": "journal-text",
+   "active": 1
+  },
+  {
+   "location": "header",
+   "label": "Contact",
+   "url": "contact",
+   "type": "link",
+   "icon": "envelope",
+   "active": 1
+  },
+  {
+   "location": "footer",
+   "label": "Home",
+   "url": "/",
+   "type": "link",
+   "active": 1
+  },
+  {
+   "location": "footer",
+   "label": "About Us",
+   "url": "about",
+   "type": "link",
+   "active": 1
+  },
+  {
+   "location": "footer",
+   "label": "Services",
+   "url": "services",
+   "type": "link",
+   "active": 1
+  },
+  {
+   "location": "footer",
+   "label": "Blog",
+   "url": "blog",
+   "type": "link",
+   "active": 1
+  },
+  {
+   "location": "footer",
+   "label": "Contact",
+   "url": "contact",
+   "type": "link",
+   "active": 1
+  },
+  {
+   "location": "footer",
+   "label": "Get a Free Quote",
+   "url": "#contact",
+   "type": "link",
+   "active": 1
+  }
+ ],
+ "redirects": {
+  "index.html": "",
+  "about.html": "about",
+  "services.html": "services",
+  "blog.html": "blog",
+  "contact.html": "contact",
+  "service-details.html?s=renovation": "services/renovation",
+  "service-details.html?s=pool": "services/pool",
+  "service-details.html?s=painting": "services/painting",
+  "service-details.html?s=waterproofing": "services/waterproofing",
+  "service-details.html?s=electrical": "services/electrical",
+  "service-details.html?s=epoxy": "services/epoxy",
+  "service-details.html?s=flooring": "services/flooring",
+  "service-details.html?s=plumbing": "services/plumbing",
+  "service-details.html?s=handyman": "services/handyman",
+  "blog-details.html?post=leak": "blog/leak",
+  "blog-details.html?post=loss": "blog/loss",
+  "blog-details.html?post=crack": "blog/crack",
+  "blog-details.html?post=wproof": "blog/wproof",
+  "blog-details.html?post=pump": "blog/pump",
+  "blog-details.html?post=tile": "blog/tile",
+  "blog-details.html?post=level": "blog/level",
+  "blog-details.html?post=maint": "blog/maint",
+  "blog-details.html?post=light": "blog/light",
+  "blog-details.html?post=socket": "blog/socket",
+  "blog-details.html?post=power": "blog/power",
+  "blog-details.html?post=elec": "blog/elec",
+  "blog-details.html?post=paint": "blog/paint",
+  "blog-details.html?post=pool": "blog/pool",
+  "blog-details.html?post=roof": "blog/roof",
+  "blog-details.html?post=rooftop": "blog/rooftop",
+  "blog-details.html?post=basement": "blog/basement",
+  "blog-details.html?post=window": "blog/window",
+  "blog-details.html?post=appliance": "blog/appliance",
+  "blog-details.html?post=door": "blog/door",
+  "blog-details.html?post=drill": "blog/drill",
+  "blog-details.html?post=marble": "blog/marble",
+  "blog-details.html?post=flat": "blog/flat",
+  "blog-details.html?post=epoxy": "blog/epoxy",
+  "blog-details.html?post=plumb": "blog/plumb"
+ },
+ "media": [
+  "assets/img/blog-appliance.jpg",
+  "assets/img/blog-basement.jpg",
+  "assets/img/blog-crack.jpg",
+  "assets/img/blog-detect.jpg",
+  "assets/img/blog-door.jpg",
+  "assets/img/blog-drill.jpg",
+  "assets/img/blog-elec.jpg",
+  "assets/img/blog-epoxy.jpg",
+  "assets/img/blog-flat.jpg",
+  "assets/img/blog-leak.jpg",
+  "assets/img/blog-level.jpg",
+  "assets/img/blog-light.jpg",
+  "assets/img/blog-loss.jpg",
+  "assets/img/blog-maint.jpg",
+  "assets/img/blog-marble.jpg",
+  "assets/img/blog-paint.jpg",
+  "assets/img/blog-plumb.jpg",
+  "assets/img/blog-pool.jpg",
+  "assets/img/blog-power.jpg",
+  "assets/img/blog-pump.jpg",
+  "assets/img/blog-roof.jpg",
+  "assets/img/blog-rooftop.jpg",
+  "assets/img/blog-socket.jpg",
+  "assets/img/blog-tile.jpg",
+  "assets/img/blog-window.jpg",
+  "assets/img/blog-wproof.jpg",
+  "assets/img/favicon.png",
+  "assets/img/hero-pool.jpg",
+  "assets/img/hero-team.jpg",
+  "assets/img/logo-full.png",
+  "assets/img/logo.png",
+  "assets/img/renov-bath.jpg",
+  "assets/img/renov-kitchen.jpg",
+  "assets/img/renov-kitchen2.jpg",
+  "assets/img/renov-team.jpg",
+  "assets/img/story-handshake.jpg",
+  "assets/img/story-site.jpg",
+  "assets/img/svc-electrical.jpg",
+  "assets/img/svc-handyman.jpg",
+  "assets/img/svc-painting.jpg",
+  "assets/img/svc-plumbing.jpg",
+  "assets/img/svc-pool.jpg",
+  "assets/img/svc-renovation.jpg",
+  "assets/img/svc-tile.jpg",
+  "assets/img/svc-waterproof.jpg",
+  "assets/img/why-worker.jpg",
+  "assets/img/work-electrical.jpg"
+ ]
+}

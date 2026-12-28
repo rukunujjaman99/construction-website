@@ -1,0 +1,2 @@
+<?php $col = function (array $l) { foreach ($l as $i) echo '<a class="fx reveal" href="' . e(url($i['url'])) . '" data-name="' . e($i['label']) . '">' . bi($i['icon']) . '<b>' . e($i['label']) . '</b><span>→</span></a>'; }; ?>
+<?= sec_open($d) . sec_head($d) ?><div class="fix"><div><?php $col($d['left'] ?? []) ?></div><a class="orb" href="<?= e(tel_link()) ?>"><b><?= e($d['big'] ?? '') ?></b><span><?= e($d['small'] ?? '') ?></span><small id="orbName"><?= e(t('Island-wide response')) ?></small></a><div><?php $col($d['right'] ?? []) ?></div></div></div></section>

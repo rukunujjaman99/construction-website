@@ -1,0 +1,1 @@
+<?= sec_open($d) . sec_head($d) ?><div class="slider" data-auto="3500"><?= arrow('prev') ?><div class="rail r4"><?php foreach ($d['items'] ?? [] as $p) echo photo_card($p) ?></div><?= arrow('next') ?><div class="dots"></div></div></div></section>

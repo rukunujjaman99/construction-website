@@ -1,0 +1,7 @@
+<?php
+$items = array_values(array_filter($d['items'] ?? [], fn($v) => ($v['title'] ?? '') !== '' || ($v['youtube'] ?? '') !== ''));
+if (!$items) return;
+$cats = array_unique(array_filter(array_column($items, 'category'))); ?>
+<?= sec_open($d) . sec_head($d) ?><div class="d-flex flex-wrap justify-content-between gap-2 mb-3"><div class="d-flex flex-wrap gap-2"><button type="button" class="pill active" data-vf="all"><?= e(t('All')) ?></button><?php foreach ($cats as $c): ?><button type="button" class="pill" data-vf="<?= e(slugify($c)) ?>"><?= e($c) ?></button><?php endforeach ?></div>
+<div class="view"><button type="button" class="pill active" data-view="slider"><i class="bi bi-distribute-horizontal"></i> <?= e(t('Slider')) ?></button> <button type="button" class="pill" data-view="grid"><i class="bi bi-grid-3x3-gap"></i> <?= e(t('Grid')) ?></button></div></div>
+<div class="slider v-slider" data-auto="4500"><?= arrow('prev') ?><div class="rail r4"><?php foreach ($items as $v): $id = youtube_id($v['youtube'] ?? ''); $img = ($v['image'] ?? '') ?: ($id ? "https://i.ytimg.com/vi/$id/hqdefault.jpg" : ''); ?><button type="button" class="video" data-video="<?= e($id) ?>" data-cat="<?= e(slugify(($v['category'] ?? '') ?: 'all')) ?>" aria-label="<?= e($v['title']) ?>"><?php if ($img) echo img_tag($img) ?><i class="bi bi-play-fill"></i><span><b><?= e($v['title']) ?></b><small><?= e(t('Watch video')) ?></small></span></button><?php endforeach ?></div><?= arrow('next') ?><div class="dots"></div></div></div></section>

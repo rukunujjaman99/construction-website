@@ -1,0 +1,10 @@
+<?php use App\Models\Content; $all = Content::services(); ?>
+<?= sec_open($d) . sec_head($d) ?>
+<div class="sl-bar"><input type="search" id="slSearch" class="form-control" placeholder="<?= e(t('Search a service...')) ?>" aria-label="<?= e(t('Search a service...')) ?>"><div class="view"><button type="button" class="pill active" data-sl="grid"><i class="bi bi-grid-3x3-gap"></i> <?= e(t('Grid')) ?></button> <button type="button" class="pill" data-sl="list"><i class="bi bi-list-ul"></i> <?= e(t('List')) ?></button></div></div>
+<div class="tabs"><button type="button" class="pill active" data-slf="all"><?= e(t('All')) ?></button><?php foreach (Content::categories('service') as $c): ?><button type="button" class="pill" data-slf="<?= e($c['slug']) ?>"><?= e($c['name']) ?></button><?php endforeach ?></div>
+<p class="small muted text-center" id="slCount" role="status"><?= count($all) ?> <?= e(t('services')) ?></p>
+<div class="row g-4" id="slGrid"><?php foreach ($all as $s): $u = url("services/{$s['slug']}"); $links = lines($s['menu_links']); ?>
+<div class="col-md-6 col-xl-4 sl-item" data-cat="<?= e($s['cat_slug']) ?>"><article class="sl"><a class="sl-img" href="<?= e($u) ?>"><?= img_tag($s['image'], $s['title']) ?><span><i class="bi bi-<?= e($s['icon']) ?>"></i></span></a><div class="sl-body"><h2><a href="<?= e($u) ?>"><?= e($s['title']) ?></a></h2><p><?= e($s['tagline']) ?></p>
+<button type="button" class="sl-toggle" aria-expanded="false"><?= count($links) ?> <?= e(t('services')) ?> <i class="bi bi-chevron-down"></i></button><div class="sl-more"><div><?php foreach ($links as $l): [$label, $a] = array_pad(explode('|', $l, 2), 2, ''); ?><a class="chip" href="<?= e($u . ($a ? "#$a" : '')) ?>"><?= e($label) ?></a><?php endforeach ?></div></div>
+<div class="sl-btns"><a class="btn btn-gold btn-sm" href="<?= e($u) ?>"><?= e(t('View details')) ?> <i class="bi bi-arrow-right"></i></a><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="<?= e(wa_link(t('Hi, I am interested in') . ' ' . $s['title'])) ?>"><i class="bi bi-whatsapp"></i> <?= e(t('WhatsApp')) ?></a></div></div></article></div>
+<?php endforeach ?></div></div></section>

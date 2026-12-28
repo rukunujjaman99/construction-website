@@ -1,0 +1,1 @@
+<?= sec_open($d) . sec_head($d) ?><div class="row g-4 steps"><?php foreach ($d['items'] ?? [] as $n => $i): ?><div class="col-sm-6 col-lg-3 reveal"><div class="stp"><div class="ic"><?= bi($i['icon']) ?></div><small><?= e(t('STEP')) ?> <?= $n + 1 ?></small><h3><?= e($i['title']) ?></h3><p><?= e(tokens($i['text'])) ?></p></div></div><?php endforeach ?></div></div></section>

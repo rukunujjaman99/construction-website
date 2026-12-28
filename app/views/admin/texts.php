@@ -1,0 +1,5 @@
+<?php use App\Core\Csrf; use App\Texts; ?>
+<p class="text-muted">Change any fixed word on the website. An empty box keeps the word shown above it. Headings and paragraphs are edited under Pages, Services and Blog posts.</p>
+<input type="search" class="form-control mb-3 card-search" style="max-width:320px" placeholder="Search a word..." aria-label="Search">
+<form method="post"><?= Csrf::field() ?><?php foreach (Texts::GROUPS as $group => $list): ?><div class="card card-body mb-3"><h2 class="h6 fw-bold"><?= e($group) ?></h2><div class="row g-2"><?php foreach ($list as $word): $k = md5($word); ?><div class="col-md-6 search-item"><label class="form-label small mb-1" for="w<?= $k ?>"><?= e($word) ?></label><input class="form-control form-control-sm" id="w<?= $k ?>" name="w[<?= $k ?>]" value="<?= e($saved[$word] ?? '') ?>" placeholder="<?= e($word) ?>"></div><?php endforeach ?></div></div><?php endforeach ?>
+<div class="save-bar"><button class="btn btn-primary">Save texts</button></div></form>
